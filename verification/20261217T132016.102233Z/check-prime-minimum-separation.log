@@ -1,0 +1,3 @@
+Pocklington certified p = 1 + 5*(222671*B5)^2 (857 digits).
+Verified strict quartet at floor(p/5)+1, with last three denominators divisible by p.
+Both shifted cofactors are squares plus one. The Lean separation theorem excludes a triple at this first denominator.

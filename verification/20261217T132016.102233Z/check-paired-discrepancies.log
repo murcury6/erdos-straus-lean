@@ -1,0 +1,8 @@
+p=53, e=0, counts at 4 and 28: (3, 3), (1, 1), ratio=3
+p=389, e=1, counts at 4 and 28: (5, 5), (3, 3), ratio=5/3
+p=2741, e=2, counts at 4 and 28: (7, 7), (5, 5), ratio=7/5
+p=48017, e=3, counts at 4 and 28: (9, 9), (7, 7), ratio=9/7
+Verified actual counts at gap 3 for all 751 eligible primes through 200000.
+p=60285677, numerator multiplier 91: [(7, 4), (63, 36), (175, 100), (343, 196)], discrepancies [1, 9, 25, 49].
+p=351474557249, numerator multiplier 1729: [(1, 1), (27, 27), (125, 125), (343, 343)].
+Verified the arithmetic residue permutations in blocks of lengths 7, 49, 343 and 2401.

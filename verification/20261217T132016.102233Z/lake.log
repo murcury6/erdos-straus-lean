@@ -1,0 +1,1875 @@
+ℹ [916/1229] Replayed ErdosStraus.Modules.Foundations
+info: ErdosStraus/Modules/Foundations.lean:25:0: 'ErdosStraus.five_to_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Foundations.lean:26:0: 'ErdosStraus.egyptian_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Foundations.lean:27:0: 'ErdosStraus.egyptian_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Foundations.lean:28:0: 'ErdosStraus.targets_of_prime_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Foundations.lean:29:0: 'ErdosStraus.construction_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Foundations.lean:30:0: 'ErdosStraus.construction_targets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Foundations.lean:31:0: 'ErdosStraus.example_538561' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Foundations.lean:32:0: 'ErdosStraus.mordell_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1096/1229] Replayed ErdosStraus.Modules.Certificates
+info: ErdosStraus/Modules/Certificates.lean:28:0: 'ErdosStraus.Certificate.Row.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Certificates.lean:29:0: 'ErdosStraus.Certificate.Poly.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Certificates.lean:30:0: 'ErdosStraus.B5_eq_primorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Certificates.lean:31:0: 'ErdosStraus.B6_eq_primorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Certificates.lean:32:0: 'ErdosStraus.failure_five_B5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Certificates.lean:33:0: 'ErdosStraus.failure_six_B6' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Certificates.lean:34:0: 'ErdosStraus.five_through_10_pow_422' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Certificates.lean:35:0: 'ErdosStraus.six_through_10_pow_2142' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Certificates.lean:36:0: 'ErdosStraus.targets_iff_residual_five_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Certificates.lean:37:0: 'ErdosStraus.necessary_above_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3293/3451] Replayed ErdosStraus.GeometricPrimeBase
+info: ErdosStraus/GeometricPrimeBase.lean:72:0: 'ErdosStraus.Geometric.fixedPrime_quartet_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3295/3451] Replayed ErdosStraus.PrimeSupport
+info: ErdosStraus/PrimeSupport.lean:52:0: 'ErdosStraus.Geometric.two_ratio_primes_required_688716001' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeSupport.lean:53:0: 'ErdosStraus.Geometric.support_34_attained_688716001' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3303/3451] Replayed ErdosStraus.GeometricSixEnds
+warning: ErdosStraus/GeometricSixEnds.lean:24:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ErdosStraus/GeometricSixEnds.lean:38:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ErdosStraus/GeometricSixEnds.lean:51:62: unused variable `ha`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3304/3451] Replayed ErdosStraus.GeometricSixPositive
+warning: ErdosStraus/GeometricSixPositive.lean:17:36: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ℹ [3306/3451] Replayed ErdosStraus.GeometricExample
+info: ErdosStraus/GeometricExample.lean:22:0: 'ErdosStraus.Geometric.no_quartet_shape_538561' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/GeometricExample.lean:23:0: 'ErdosStraus.Geometric.no_quintet_shape_538561' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3307/3451] Replayed ErdosStraus.RatioMinimum
+warning: ErdosStraus/RatioMinimum.lean:85:30: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ErdosStraus/RatioMinimum.lean:109:0: 'ErdosStraus.Geometric.no_cyclic_ratios_538561' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/RatioMinimum.lean:110:0: 'ErdosStraus.Geometric.two_generators_attained_538561' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3308/3451] Replayed ErdosStraus.IndependentRatios
+info: ErdosStraus/IndependentRatios.lean:105:0: 'ErdosStraus.Geometric.independent_ratios_538561' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3609/3655] Replayed ErdosStraus.ShiftFive
+info: ErdosStraus/ShiftFive.lean:136:0: 'ErdosStraus.shifted_five_square_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ShiftFive.lean:137:0: 'ErdosStraus.failure_shifted_five_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ShiftFive.lean:138:0: 'ErdosStraus.shifted_nine_ternary' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3610/3655] Replayed ErdosStraus.ShiftSix
+info: ErdosStraus/ShiftSix.lean:64:0: 'ErdosStraus.shifted_six_of_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ShiftSix.lean:65:0: 'ErdosStraus.failure_shifted_six_prime_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3617/3893] Replayed ErdosStraus.ConstructionDistinct
+info: ErdosStraus/ConstructionDistinct.lean:91:0: 'ErdosStraus.distinct_expansions_of_construction_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ConstructionDistinct.lean:92:0: 'ErdosStraus.exists_prime_many_distinct_expansions' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3618/3893] Replayed ErdosStraus.AsymmetricPaths
+info: ErdosStraus/AsymmetricPaths.lean:81:0: 'ErdosStraus.asymmetric_path_of_divisor_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/AsymmetricPaths.lean:82:0: 'ErdosStraus.arbitrarily_large_asymmetric_path_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3621/3893] Replayed ErdosStraus.Modules.Geometry
+info: ErdosStraus/Modules/Geometry.lean:35:0: 'ErdosStraus.common_divisor_targets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Geometry.lean:36:0: 'ErdosStraus.marked_divisor_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Geometry.lean:37:0: 'ErdosStraus.targets_of_fourEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Geometry.lean:38:0: 'ErdosStraus.denominator_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Geometry.lean:39:0: 'ErdosStraus.egyptian_of_ratio_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Geometry.lean:40:0: 'ErdosStraus.complementary_gcd_lcm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Geometry.lean:41:0: 'ErdosStraus.Geometric.integralBaseRows_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Geometry.lean:42:0: 'ErdosStraus.Geometric.fixedPrime_quartet_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Geometry.lean:43:0: 'ErdosStraus.Geometric.two_ratio_primes_required_688716001' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Geometry.lean:44:0: 'ErdosStraus.Geometric.five_cyclic_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Geometry.lean:45:0: 'ErdosStraus.Geometric.six_cyclic_iff_cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Geometry.lean:46:0: 'ErdosStraus.Geometric.no_cyclic_ratios_538561' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Geometry.lean:47:0: 'ErdosStraus.Geometric.two_generators_attained_538561' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Geometry.lean:48:0: 'ErdosStraus.Geometric.independent_ratios_538561' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Geometry.lean:49:0: 'ErdosStraus.construction_parameters_iff_prime_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Geometry.lean:50:0: 'ErdosStraus.progression_many_construction_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Geometry.lean:51:0: 'ErdosStraus.stripped_ratio_den_escapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Geometry.lean:52:0: 'ErdosStraus.stripped_ratio_den_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Geometry.lean:53:0: 'ErdosStraus.progression_many_expansions_large_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Geometry.lean:54:0: 'ErdosStraus.primes_many_expansions_large_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3622/3893] Replayed ErdosStraus.ShiftExamples
+info: ErdosStraus/ShiftExamples.lean:64:0: 'ErdosStraus.ShiftExamples.first_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ShiftExamples.lean:65:0: 'ErdosStraus.ShiftExamples.second_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ShiftExamples.lean:66:0: 'ErdosStraus.ShiftExamples.cofactor_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ShiftExamples.lean:67:0: 'ErdosStraus.ShiftExamples.first_targets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ShiftExamples.lean:68:0: 'ErdosStraus.ShiftExamples.second_targets' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3623/3893] Replayed ErdosStraus.ShiftedValuation
+info: ErdosStraus/ShiftedValuation.lean:167:0: 'ErdosStraus.shifted_prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ShiftedValuation.lean:168:0: 'ErdosStraus.smooth_shift_targets' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3624/3893] Replayed ErdosStraus.SecondConstruction
+info: ErdosStraus/SecondConstruction.lean:175:0: 'ErdosStraus.four_binary_iff_prime_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/SecondConstruction.lean:176:0: 'ErdosStraus.three_with_first_shift_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/SecondConstruction.lean:177:0: 'ErdosStraus.first_shift_separates_in_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3625/3893] Replayed ErdosStraus.TwoShiftFrontier
+info: ErdosStraus/TwoShiftFrontier.lean:73:0: 'ErdosStraus.targets_iff_two_shift_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/TwoShiftFrontier.lean:74:0: 'ErdosStraus.both_shift_obstructions_in_every_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3626/3893] Replayed ErdosStraus.ThirdShiftFamily
+info: ErdosStraus/ThirdShiftFamily.lean:60:0: 'ErdosStraus.third_shift_family_in_every_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ThirdShiftFamily.lean:61:0: 'ErdosStraus.unbounded_third_shift_success' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3627/3893] Replayed ErdosStraus.PointwiseCoverage
+info: ErdosStraus/PointwiseCoverage.lean:131:0: 'ErdosStraus.three_with_nine_shift_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3628/3893] Replayed ErdosStraus.ThreeShiftFrontier
+info: ErdosStraus/ThreeShiftFrontier.lean:35:0: 'ErdosStraus.targets_iff_three_shift_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3629/3893] Replayed ErdosStraus.DivisorAmplification
+info: ErdosStraus/DivisorAmplification.lean:84:0: 'ErdosStraus.many_binary_completions_of_residue_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/DivisorAmplification.lean:160:0: 'ErdosStraus.quadratic_many_quartets_of_residue_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3630/3893] Replayed ErdosStraus.BinaryCompletionCount
+info: ErdosStraus/BinaryCompletionCount.lean:83:0: 'ErdosStraus.card_binaryCompletions' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3631/3893] Replayed ErdosStraus.PrimeFrontierExtension
+info: ErdosStraus/PrimeFrontierExtension.lean:364:0: 'ErdosStraus.Nineteen.binary_four_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeFrontierExtension.lean:365:0: 'ErdosStraus.three_with_nineteen_shift_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeFrontierExtension.lean:366:0: 'ErdosStraus.three_with_reflected_nineteen_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeFrontierExtension.lean:367:0: 'ErdosStraus.targets_iff_four_shift_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeFrontierExtension.lean:368:0: 'ErdosStraus.nineteen_separates_20521' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3632/3893] Replayed ErdosStraus.CompositeShiftFrontier
+info: ErdosStraus/CompositeShiftFrontier.lean:294:0: 'ErdosStraus.CompositeShift.fourteen_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/CompositeShiftFrontier.lean:295:0: 'ErdosStraus.CompositeShift.twentyFour_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/CompositeShiftFrontier.lean:296:0: 'ErdosStraus.CompositeShift.twentyFour_binary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/CompositeShiftFrontier.lean:297:0: 'ErdosStraus.targets_iff_composite_shift_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3633/3893] Replayed ErdosStraus.CompositeShiftExample
+info: ErdosStraus/CompositeShiftExample.lean:61:0: 'ErdosStraus.CompositeShift.two_class_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3634/3893] Replayed ErdosStraus.PrimeParameterExtension
+info: ErdosStraus/PrimeParameterExtension.lean:182:0: 'ErdosStraus.PrimeQuadraticSieve.avoids_forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeParameterExtension.lean:183:0: 'ErdosStraus.PrimeQuadraticSieve.card_forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeParameterExtension.lean:184:0: 'ErdosStraus.PrimeQuadraticSieve.sieve_dimension_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3635/3893] Replayed ErdosStraus.PrimeDivisorChildren
+info: ErdosStraus/PrimeDivisorChildren.lean:78:0: 'ErdosStraus.PrimeDivisorChildren.forbidden_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeDivisorChildren.lean:79:0: 'ErdosStraus.PrimeDivisorChildren.targets_of_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeDivisorChildren.lean:80:0: 'ErdosStraus.PrimeDivisorChildren.targets_iff_divisor_survivors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3636/3893] Replayed ErdosStraus.DivisorClassTest
+info: ErdosStraus/DivisorClassTest.lean:17:0: 'ErdosStraus.DivisorClassTest.targets_of_divisor_mod_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3637/3893] Replayed ErdosStraus.PrimeCofactorDepth
+info: ErdosStraus/PrimeCofactorDepth.lean:147:0: 'ErdosStraus.PrimeCofactorDepth.prime_witnesses_at_odd_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3638/3893] Replayed ErdosStraus.PrimeMinimumQuartet
+info: ErdosStraus/PrimeMinimumQuartet.lean:96:0: 'ErdosStraus.PrimeMinimumQuartet.quartet_of_nested_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMinimumQuartet.lean:97:0: 'ErdosStraus.PrimeMinimumQuartet.prime_minimum_quartets_at_odd_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3639/3893] Replayed ErdosStraus.PrimeMinimumSeparation
+info: ErdosStraus/PrimeMinimumSeparation.lean:41:0: 'ErdosStraus.PrimeMinimumQuartet.quadratic_minimum_quartet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMinimumSeparation.lean:42:0: 'ErdosStraus.PrimeMinimumQuartet.quadratic_prime_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3640/3893] Replayed ErdosStraus.Modules.PrimeFrontier
+info: ErdosStraus/Modules/PrimeFrontier.lean:37:0: 'ErdosStraus.failure_shifted_five_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeFrontier.lean:38:0: 'ErdosStraus.ShiftExamples.first_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeFrontier.lean:39:0: 'ErdosStraus.ShiftExamples.second_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeFrontier.lean:40:0: 'ErdosStraus.ShiftExamples.cofactor_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeFrontier.lean:41:0: 'ErdosStraus.failure_shifted_six_prime_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeFrontier.lean:42:0: 'ErdosStraus.shifted_prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeFrontier.lean:43:0: 'ErdosStraus.smooth_shift_targets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeFrontier.lean:44:0: 'ErdosStraus.targets_iff_two_shift_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeFrontier.lean:45:0: 'ErdosStraus.third_shift_family_in_every_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeFrontier.lean:46:0: 'ErdosStraus.quadratic_many_quartets_of_residue_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeFrontier.lean:47:0: 'ErdosStraus.card_binaryCompletions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeFrontier.lean:48:0: 'ErdosStraus.targets_iff_three_shift_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeFrontier.lean:49:0: 'ErdosStraus.prime_181_fixed_first_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeFrontier.lean:50:0: 'ErdosStraus.targets_iff_four_shift_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeFrontier.lean:51:0: 'ErdosStraus.Nineteen.binary_four_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeFrontier.lean:52:0: 'ErdosStraus.nineteen_separates_20521' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeFrontier.lean:53:0: 'ErdosStraus.PrimeQuadraticSieve.prime_value_mod_90' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeFrontier.lean:54:0: 'ErdosStraus.PrimeQuadraticSieve.no_fixed_first_factors_of_mod_90' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/PrimeFrontier.lean:55:0: 'ErdosStraus.PrimeQuadraticSieve.card_forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeFrontier.lean:56:0: 'ErdosStraus.PrimeQuadraticSieve.sieve_dimension_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeFrontier.lean:57:0: 'ErdosStraus.CompositeShift.fourteen_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeFrontier.lean:58:0: 'ErdosStraus.CompositeShift.twentyFour_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeFrontier.lean:59:0: 'ErdosStraus.CompositeShift.two_class_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeFrontier.lean:60:0: 'ErdosStraus.targets_iff_composite_shift_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeFrontier.lean:61:0: 'ErdosStraus.PrimeDivisorChildren.targets_iff_divisor_survivors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3641/3893] Replayed ErdosStraus.QuadraticCoverage
+info: ErdosStraus/QuadraticCoverage.lean:299:0: 'ErdosStraus.quadratic_denominator_at_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/QuadraticCoverage.lean:300:0: 'ErdosStraus.QuadraticFourTemplate.fails_on_multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/QuadraticCoverage.lean:301:0: 'ErdosStraus.QuadraticFourTemplate.eventually_fails_on_multiples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/QuadraticCoverage.lean:302:0: 'ErdosStraus.solvable_outside_polynomial_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/QuadraticCoverage.lean:303:0: 'ErdosStraus.solvable_outside_perturbed_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/QuadraticCoverage.lean:304:0: 'ErdosStraus.solvable_outside_rational_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/QuadraticCoverage.lean:305:0: 'ErdosStraus.progression_eventually_outside_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3646/3893] Replayed ErdosStraus.QuadraticFrontier
+info: ErdosStraus/QuadraticFrontier.lean:43:0: 'ErdosStraus.density_one_many_outside_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/QuadraticFrontier.lean:44:0: 'ErdosStraus.density_one_many_outside_rational_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3648/3893] Replayed ErdosStraus.CharacterContraction
+info: ErdosStraus/CharacterContraction.lean:33:0: 'ErdosStraus.odd_geometric_average_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3649/3893] Replayed ErdosStraus.DivisorFourier
+info: ErdosStraus/DivisorFourier.lean:71:0: 'ErdosStraus.binary_divisor_fourier_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3651/3893] Replayed ErdosStraus.QuadraticEquidistribution
+info: ErdosStraus/QuadraticEquidistribution.lean:97:0: 'ErdosStraus.QuadraticDensity.density_one_ordered_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3652/3893] Replayed ErdosStraus.UnorderedCompletions
+info: ErdosStraus/UnorderedCompletions.lean:77:0: 'ErdosStraus.twice_unorderedBinaryCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3653/3893] Replayed ErdosStraus.QuadraticUnorderedDensity
+info: ErdosStraus/QuadraticUnorderedDensity.lean:138:0: 'ErdosStraus.QuadraticDensity.quadratic_fixed_first_unordered_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3654/3893] Replayed ErdosStraus.QuadraticCompletionLaw
+info: ErdosStraus/QuadraticCompletionLaw.lean:67:0: 'ErdosStraus.QuadraticDensity.quadratic_completion_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3658/3893] Replayed ErdosStraus.PowerSubsequence
+info: ErdosStraus/PowerSubsequence.lean:324:0: 'ErdosStraus.QuadraticDensity.power_completion_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PowerSubsequence.lean:325:0: 'ErdosStraus.QuadraticDensity.all_power_degrees_completion_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PowerSubsequence.lean:326:0: 'ErdosStraus.QuadraticDensity.polynomial_completion_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PowerSubsequence.lean:327:0: 'ErdosStraus.QuadraticDensity.odd_polynomial_completion_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PowerSubsequence.lean:328:0: 'ErdosStraus.QuadraticDensity.dyadic_original_shift_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3660/3893] Replayed ErdosStraus.QuadraticAlmostPrimes
+info: ErdosStraus/QuadraticAlmostPrimes.lean:149:0: 'ErdosStraus.admissible_progression_many_completions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/QuadraticAlmostPrimes.lean:150:0: 'ErdosStraus.progression_quadratic_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/QuadraticAlmostPrimes.lean:151:0: 'ErdosStraus.progression_quadratic_irreducible_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3661/3893] Replayed ErdosStraus.Modules.QuadraticCounts
+info: ErdosStraus/Modules/QuadraticCounts.lean:25:0: 'ErdosStraus.not_summable_prime_reciprocals_in_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/QuadraticCounts.lean:26:0: 'ErdosStraus.QuadraticDensity.density_one_prime_factors_in_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/QuadraticCounts.lean:27:0: 'ErdosStraus.QuadraticDensity.density_one_many_fixed_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/QuadraticCounts.lean:28:0: 'ErdosStraus.QuadraticDensity.density_one_ternary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/QuadraticCounts.lean:29:0: 'ErdosStraus.density_one_many_outside_rational_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/QuadraticCounts.lean:30:0: 'ErdosStraus.QuadraticDensity.density_one_ordered_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/QuadraticCounts.lean:31:0: 'ErdosStraus.admissible_progression_many_completions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/QuadraticCounts.lean:32:0: 'ErdosStraus.progression_quadratic_irreducible_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/QuadraticCounts.lean:33:0: 'ErdosStraus.QuadraticDensity.quadratic_completion_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/QuadraticCounts.lean:34:0: 'ErdosStraus.QuadraticDensity.all_power_degrees_completion_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/QuadraticCounts.lean:35:0: 'ErdosStraus.QuadraticDensity.odd_polynomial_completion_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/QuadraticCounts.lean:36:0: 'ErdosStraus.QuadraticDensity.dyadic_original_shift_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/QuadraticCounts.lean:37:0: 'ErdosStraus.divisor_average_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/QuadraticCounts.lean:38:0: 'ErdosStraus.norm_local_average_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3662/3893] Replayed ErdosStraus.PolynomialShiftTransfer
+info: ErdosStraus/PolynomialShiftTransfer.lean:83:0: 'ErdosStraus.polynomial_factor_distinct_expansions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PolynomialShiftTransfer.lean:84:0: 'ErdosStraus.affine_polynomial_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3664/3893] Replayed ErdosStraus.DistinctShiftWitnesses
+info: ErdosStraus/DistinctShiftWitnesses.lean:117:0: 'ErdosStraus.BinomialShift.finite_shift_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/DistinctShiftWitnesses.lean:118:0: 'ErdosStraus.BinomialShift.exponential_shift_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3665/3893] Replayed ErdosStraus.FiniteSieveMoment
+info: ErdosStraus/FiniteSieveMoment.lean:336:0: 'ErdosStraus.FiniteSieve.weighted_bonferroni' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/FiniteSieveMoment.lean:337:0: 'ErdosStraus.FiniteSieve.symmetricSum_le_power_div_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/FiniteSieveMoment.lean:338:0: 'ErdosStraus.FiniteSieve.truncation_le_exp_add_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/FiniteSieveMoment.lean:339:0: 'ErdosStraus.FiniteSieve.finite_sieve_moment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/FiniteSieveMoment.lean:340:0: 'ErdosStraus.FiniteSieve.half_hit_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/FiniteSieveMoment.lean:341:0: 'ErdosStraus.FiniteSieve.half_hit_sieve_from_intersections' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/FiniteSieveMoment.lean:342:0: 'ErdosStraus.FiniteSieve.total_intersection_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/FiniteSieveMoment.lean:343:0: 'ErdosStraus.FiniteSieve.few_hits_le_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3666/3893] Replayed ErdosStraus.SieveHitBounds
+info: ErdosStraus/SieveHitBounds.lean:75:0: 'ErdosStraus.SieveHitBounds.thinning_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/SieveHitBounds.lean:76:0: 'ErdosStraus.SieveHitBounds.count_few_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3668/3893] Replayed ErdosStraus.PolynomialResidueCount
+info: ErdosStraus/PolynomialResidueCount.lean:108:0: 'ErdosStraus.PolynomialResidueCount.residue_intersection_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3669/3893] Replayed ErdosStraus.PolynomialSieveCertificate
+info: ErdosStraus/PolynomialSieveCertificate.lean:111:0: 'ErdosStraus.BinomialShift.finite_polynomial_sieve_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3670/3893] Replayed ErdosStraus.FactorialSieveTail
+info: ErdosStraus/FactorialSieveTail.lean:39:0: 'ErdosStraus.FiniteSieve.eventually_factorial_tail_le_log_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3671/3893] Replayed ErdosStraus.SieveCutoff
+info: ErdosStraus/SieveCutoff.lean:93:0: 'ErdosStraus.SieveCutoff.eventual_cutoffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3672/3893] Replayed ErdosStraus.LogarithmicSieve
+info: ErdosStraus/LogarithmicSieve.lean:224:0: 'ErdosStraus.BinomialShift.logarithmic_exception_of_lower_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/LogarithmicSieve.lean:225:0: 'ErdosStraus.BinomialShift.logarithmic_exception_of_prime_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3675/3893] Replayed ErdosStraus.BinomialDensity
+info: ErdosStraus/BinomialDensity.lean:110:0: 'ErdosStraus.BinomialShift.density_one_binomial_shift_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/BinomialDensity.lean:111:0: 'ErdosStraus.BinomialShift.binomial_class_strict_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/BinomialDensity.lean:112:0: 'ErdosStraus.BinomialShift.binomial_density_one_strict_triples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3676/3893] Replayed ErdosStraus.OddPolynomialDensity
+info: ErdosStraus/OddPolynomialDensity.lean:114:0: 'ErdosStraus.BinomialShift.polynomial_density_of_negative_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/OddPolynomialDensity.lean:115:0: 'ErdosStraus.BinomialShift.odd_integer_polynomial_density_one_strict_triples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3678/3893] Replayed ErdosStraus.Modules.PolynomialSieve
+info: ErdosStraus/Modules/PolynomialSieve.lean:29:0: 'ErdosStraus.BinomialShift.complete_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialSieve.lean:30:0: 'ErdosStraus.BinomialShift.power_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialSieve.lean:31:0: 'ErdosStraus.BinomialShift.binomial_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialSieve.lean:32:0: 'ErdosStraus.BinomialShift.disjoint_shift_roots' depends on axioms: [propext]
+info: ErdosStraus/Modules/PolynomialSieve.lean:33:0: 'ErdosStraus.BinomialShift.prime_shift_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialSieve.lean:34:0: 'ErdosStraus.BinomialShift.nonsquare_class_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialSieve.lean:35:0: 'ErdosStraus.BinomialShift.unbounded_totient_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialSieve.lean:36:0: 'ErdosStraus.BinomialShift.exponential_shift_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialSieve.lean:37:0: 'ErdosStraus.polynomial_factor_distinct_expansions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialSieve.lean:38:0: 'ErdosStraus.affine_polynomial_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialSieve.lean:39:0: 'ErdosStraus.BinomialShift.many_representations_of_shift_hits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/PolynomialSieve.lean:40:0: 'ErdosStraus.BinomialShift.few_representations_le_hit_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialSieve.lean:41:0: 'ErdosStraus.SieveHitBounds.thinning_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialSieve.lean:42:0: 'ErdosStraus.SieveHitBounds.count_few_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialSieve.lean:43:0: 'ErdosStraus.FiniteSieve.finite_sieve_moment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialSieve.lean:44:0: 'ErdosStraus.PolynomialResidueCount.residue_intersection_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/PolynomialSieve.lean:45:0: 'ErdosStraus.BinomialShift.finite_polynomial_sieve_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/PolynomialSieve.lean:46:0: 'ErdosStraus.FiniteSieve.eventually_factorial_tail_le_log_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/PolynomialSieve.lean:47:0: 'ErdosStraus.SieveCutoff.eventual_cutoffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialSieve.lean:48:0: 'ErdosStraus.BinomialShift.logarithmic_exception_of_prime_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/PolynomialSieve.lean:49:0: 'ErdosStraus.BinomialShift.binomial_density_one_strict_triples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/PolynomialSieve.lean:50:0: 'ErdosStraus.BinomialShift.odd_integer_polynomial_density_one_strict_triples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/PolynomialSieve.lean:51:0: 'ErdosStraus.QuadraticDensity.density_one_of_residue_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialSieve.lean:52:0: 'ErdosStraus.BinomialShift.logarithmic_exception_of_lower_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3679/3893] Replayed ErdosStraus.PolynomialDensityExtension
+info: ErdosStraus/PolynomialDensityExtension.lean:227:0: 'ErdosStraus.BinomialShift.odd_polynomial_on_powers_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PolynomialDensityExtension.lean:228:0: 'ErdosStraus.BinomialShift.polynomial_density_of_power_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PolynomialDensityExtension.lean:229:0: 'ErdosStraus.BinomialShift.quadratic_integer_polynomial_density_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3680/3893] Replayed ErdosStraus.PrimeHarmonicLower
+info: ErdosStraus/PrimeHarmonicLower.lean:282:0: 'ErdosStraus.PrimeHarmonic.eventually_reciprocal_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeHarmonicLower.lean:283:0: 'ErdosStraus.PrimeHarmonic.eventually_classReciprocal_totient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimeHarmonicLower.lean:284:0: 'ErdosStraus.PrimeHarmonic.eventually_classReciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3681/3893] Replayed ErdosStraus.ProgressionMarks
+info: ErdosStraus/ProgressionMarks.lean:159:0: 'ErdosStraus.BinomialShift.ProgressionMarks.eventually_mass_lower_totient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3684/3893] Replayed ErdosStraus.LogarithmicProgressions
+info: ErdosStraus/LogarithmicProgressions.lean:139:0: 'ErdosStraus.BinomialShift.logRich_of_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/LogarithmicProgressions.lean:140:0: 'ErdosStraus.BinomialShift.logRich_of_residue_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3685/3893] Replayed ErdosStraus.RatioClusters
+info: ErdosStraus/RatioClusters.lean:142:0: 'ErdosStraus.BinomialShift.ratio_cluster_of_shift_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/RatioClusters.lean:143:0: 'ErdosStraus.BinomialShift.logRatioRich_of_lower_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3686/3893] Replayed ErdosStraus.QuantitativeBinomial
+info: ErdosStraus/QuantitativeBinomial.lean:69:0: 'ErdosStraus.BinomialShift.signed_binomial_logRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/QuantitativeBinomial.lean:70:0: 'ErdosStraus.BinomialShift.five_quadratic_logRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/QuantitativeBinomial.lean:71:0: 'ErdosStraus.BinomialShift.signed_binomial_logRatioRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/QuantitativeBinomial.lean:72:0: 'ErdosStraus.BinomialShift.five_quadratic_logRatioRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3687/3893] Replayed ErdosStraus.QuantitativeQuadratic
+info: ErdosStraus/QuantitativeQuadratic.lean:93:0: 'ErdosStraus.BinomialShift.quadratic_logRich_of_signed_binomials' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/QuantitativeQuadratic.lean:133:0: 'ErdosStraus.BinomialShift.all_signed_binomial_logRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/QuantitativeQuadratic.lean:134:0: 'ErdosStraus.BinomialShift.quadratic_polynomial_logRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/QuantitativeQuadratic.lean:209:0: 'ErdosStraus.BinomialShift.polynomial_factor_logRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/QuantitativeQuadratic.lean:246:0: 'ErdosStraus.BinomialShift.reducible_degree_le_five_logRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3688/3893] Replayed ErdosStraus.QuantitativeOddPowers
+info: ErdosStraus/QuantitativeOddPowers.lean:154:0: 'ErdosStraus.BinomialShift.odd_polynomial_on_powers_logRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3689/3893] Replayed ErdosStraus.SimultaneousNumerators
+info: ErdosStraus/SimultaneousNumerators.lean:77:0: 'ErdosStraus.BinomialShift.all_divisors_have_triples_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/SimultaneousNumerators.lean:78:0: 'ErdosStraus.BinomialShift.simultaneous_bad_count_le_factorial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/SimultaneousNumerators.lean:79:0: 'ErdosStraus.BinomialShift.simultaneous_five_quadratic_logRich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3690/3893] Replayed ErdosStraus.LogarithmicPrimeProgressions
+info: ErdosStraus/LogarithmicPrimeProgressions.lean:166:0: 'ErdosStraus.BinomialShift.summable_exceptional_reciprocals' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/LogarithmicPrimeProgressions.lean:167:0: 'ErdosStraus.BinomialShift.logRich_good_prime_progression_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/LogarithmicPrimeProgressions.lean:168:0: 'ErdosStraus.BinomialShift.logRich_arbitrarily_large_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3691/3893] Replayed ErdosStraus.ResidualPrimeMultiplicity
+info: ErdosStraus/ResidualPrimeMultiplicity.lean:52:0: 'ErdosStraus.BinomialShift.simultaneous_prime_denominator_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/ResidualPrimeMultiplicity.lean:53:0: 'ErdosStraus.BinomialShift.residual_primes_polylog_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3692/3893] Replayed ErdosStraus.LogarithmicSubfamilies
+info: ErdosStraus/LogarithmicSubfamilies.lean:75:0: 'ErdosStraus.BinomialShift.logRich_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/LogarithmicSubfamilies.lean:76:0: 'ErdosStraus.BinomialShift.tendsto_exceptionalFraction_of_logRich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/LogarithmicSubfamilies.lean:77:0: 'ErdosStraus.BinomialShift.logRich_relative_almostPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3693/3893] Replayed ErdosStraus.QuadraticAlmostPrimeMultiplicity
+info: ErdosStraus/QuadraticAlmostPrimeMultiplicity.lean:76:0: 'ErdosStraus.BinomialShift.quadraticSample_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/QuadraticAlmostPrimeMultiplicity.lean:77:0: 'ErdosStraus.BinomialShift.quadratic_almostPrimes_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/QuadraticAlmostPrimeMultiplicity.lean:78:0: 'ErdosStraus.BinomialShift.quadratic_almostPrimes_simultaneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3694/3893] Replayed ErdosStraus.PrimeIndexSubfamily
+info: ErdosStraus/PrimeIndexSubfamily.lean:59:0: 'ErdosStraus.BinomialShift.prime_index_count_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeIndexSubfamily.lean:60:0: 'ErdosStraus.BinomialShift.logRich_relative_prime_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3696/3893] Replayed ErdosStraus.CubicLocalRoot
+info: ErdosStraus/CubicLocalRoot.lean:52:0: 'ErdosStraus.BinomialShift.cubic_root_of_disc_nonsquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/CubicLocalRoot.lean:64:0: 'ErdosStraus.BinomialShift.cubic_int_root_mod_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3698/3893] Replayed ErdosStraus.CubicShiftWeights
+info: ErdosStraus/CubicShiftWeights.lean:36:0: 'ErdosStraus.BinomialShift.unbounded_cubic_shift_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3699/3893] Replayed ErdosStraus.CubicDiscriminantClasses
+info: ErdosStraus/CubicDiscriminantClasses.lean:117:0: 'ErdosStraus.BinomialShift.negative_discriminant_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3700/3893] Replayed ErdosStraus.QuantitativeCubic
+info: ErdosStraus/QuantitativeCubic.lean:58:0: 'ErdosStraus.BinomialShift.cubic_polynomial_logRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/QuantitativeCubic.lean:59:0: 'ErdosStraus.BinomialShift.cubic_polynomial_logRatioRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3701/3893] Replayed ErdosStraus.IntegralFactorization
+info: ErdosStraus/IntegralFactorization.lean:48:0: 'ErdosStraus.BinomialShift.exists_integral_factorization_of_rat_reducible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3702/3893] Replayed ErdosStraus.CubicFactorTransfer
+info: ErdosStraus/CubicFactorTransfer.lean:21:0: 'ErdosStraus.BinomialShift.reducible_degree_le_seven_of_cubic_logRich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/CubicFactorTransfer.lean:32:0: 'ErdosStraus.BinomialShift.reducible_degree_le_seven_logRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/CubicFactorTransfer.lean:43:0: 'ErdosStraus.BinomialShift.rationally_reducible_degree_le_seven_logRich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3704/3893] Replayed ErdosStraus.PolynomialPermutationSubstitution
+info: ErdosStraus/PolynomialPermutationSubstitution.lean:92:0: 'ErdosStraus.BinomialShift.surjectiveOnPrimeClass_odd_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PolynomialPermutationSubstitution.lean:93:0: 'ErdosStraus.BinomialShift.HasPolynomialRootSupply.comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3705/3893] Replayed ErdosStraus.CubicPermutationSubstitution
+info: ErdosStraus/CubicPermutationSubstitution.lean:90:0: 'ErdosStraus.BinomialShift.cubic_has_root_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/CubicPermutationSubstitution.lean:91:0: 'ErdosStraus.BinomialShift.cubic_substitution_logRatioRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/CubicPermutationSubstitution.lean:92:0: 'ErdosStraus.BinomialShift.cubic_on_odd_powers_logRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3706/3893] Replayed ErdosStraus.EvenQuarticShifts
+info: ErdosStraus/EvenQuarticShifts.lean:136:0: 'ErdosStraus.BinomialShift.unbounded_even_quartic_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3708/3893] Replayed ErdosStraus.QuarticPrimeClasses
+info: ErdosStraus/QuarticPrimeClasses.lean:110:0: 'ErdosStraus.BinomialShift.quartic_prime_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3709/3893] Replayed ErdosStraus.QuarticLocalRoot
+info: ErdosStraus/QuarticLocalRoot.lean:40:0: 'ErdosStraus.BinomialShift.even_quartic_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/QuarticLocalRoot.lean:57:0: 'ErdosStraus.BinomialShift.quadratic_power_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3710/3893] Replayed ErdosStraus.EvenQuarticDensity
+info: ErdosStraus/EvenQuarticDensity.lean:155:0: 'ErdosStraus.BinomialShift.quadratic_power_has_root_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/EvenQuarticDensity.lean:156:0: 'ErdosStraus.BinomialShift.quadratic_power_logRatioRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/EvenQuarticDensity.lean:157:0: 'ErdosStraus.BinomialShift.quadratic_on_all_powers_logRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/EvenQuarticDensity.lean:158:0: 'ErdosStraus.BinomialShift.even_quartic_logRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3711/3893] Replayed ErdosStraus.CyclotomicRatioFamilies
+info: ErdosStraus/CyclotomicRatioFamilies.lean:34:0: 'ErdosStraus.BinomialShift.cyclotomic_three_powers_logRatioRich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3712/3893] Replayed ErdosStraus.QuarticSymmetry
+info: ErdosStraus/QuarticSymmetry.lean:118:0: 'ErdosStraus.BinomialShift.zero_tilt_quartic_logRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/QuarticSymmetry.lean:119:0: 'ErdosStraus.BinomialShift.rational_quadratic_composition_logRich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3713/3893] Replayed ErdosStraus.QuarticShiftObstruction
+info: ErdosStraus/QuarticShiftObstruction.lean:108:0: 'ErdosStraus.BinomialShift.finite_rational_quadratic_factor_shifts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/QuarticShiftObstruction.lean:180:0: 'ErdosStraus.BinomialShift.eventually_irreducible_quartic_shifts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3714/3893] Replayed ErdosStraus.QuadraticRatioClusters
+info: ErdosStraus/QuadraticRatioClusters.lean:63:0: 'ErdosStraus.BinomialShift.quadratic_polynomial_logRatioRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3715/3893] Replayed ErdosStraus.RatioClusterGeometry
+info: ErdosStraus/RatioClusterGeometry.lean:92:0: 'ErdosStraus.BinomialShift.prime_ratio_clusters' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/RatioClusterGeometry.lean:93:0: 'ErdosStraus.BinomialShift.ratio_cluster_size_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/RatioClusterGeometry.lean:94:0: 'ErdosStraus.BinomialShift.large_ratios_in_cluster' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3716/3893] Replayed ErdosStraus.SquareShiftObstruction
+info: ErdosStraus/SquareShiftObstruction.lean:92:0: 'ErdosStraus.BinomialShift.square_shift_no_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/SquareShiftObstruction.lean:93:0: 'ErdosStraus.BinomialShift.square_scaled_shift_hits_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/SquareShiftObstruction.lean:94:0: 'ErdosStraus.BinomialShift.square_shift_hits_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3717/3893] Replayed ErdosStraus.PrimeSquareGap
+info: ErdosStraus/PrimeSquareGap.lean:266:0: 'ErdosStraus.BinomialShift.no_ratio_cluster_on_coprime_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimeSquareGap.lean:267:0: 'ErdosStraus.BinomialShift.squares_not_logRatioRich_of_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeSquareGap.lean:268:0: 'ErdosStraus.BinomialShift.squares_not_logRatioRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeSquareGap.lean:269:0: 'ErdosStraus.BinomialShift.no_first_term_on_prime_square_of_four_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimeSquareGap.lean:270:0: 'ErdosStraus.BinomialShift.simultaneous_prime_squares_escape_every_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimeSquareGap.lean:271:0: 'ErdosStraus.BinomialShift.no_first_term_on_prime_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeSquareGap.lean:272:0: 'ErdosStraus.BinomialShift.solvable_prime_squares_escape_every_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3718/3893] Replayed ErdosStraus.ResidualRatioClusters
+info: ErdosStraus/ResidualRatioClusters.lean:34:0: 'ErdosStraus.BinomialShift.simultaneous_ratio_clusters' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ResidualRatioClusters.lean:35:0: 'ErdosStraus.BinomialShift.five_residual_ratio_cluster_exceptional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3815/3893] Replayed ErdosStraus.IdealPrimeHarmonic
+info: ErdosStraus/IdealPrimeHarmonic.lean:211:0: 'ErdosStraus.IdealPrimeHarmonic.truncated_euler_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/IdealPrimeHarmonic.lean:212:0: 'ErdosStraus.IdealPrimeHarmonic.eventually_ideal_harmonic_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/IdealPrimeHarmonic.lean:213:0: 'ErdosStraus.IdealPrimeHarmonic.eventually_prime_ideal_harmonic_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3822/3893] Replayed ErdosStraus.SplitPrimeFibers
+info: ErdosStraus/SplitPrimeFibers.lean:87:0: 'ErdosStraus.SplitPrimeFibers.card_fiber_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/SplitPrimeFibers.lean:88:0: 'ErdosStraus.SplitPrimeFibers.norm_eq_or_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3823/3893] Replayed ErdosStraus.SplitPrimeHarmonic
+info: ErdosStraus/SplitPrimeHarmonic.lean:90:0: 'ErdosStraus.SplitPrimeHarmonic.eventually_good_prime_harmonic_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3824/3893] Replayed ErdosStraus.BinaryRatioRigidity
+info: ErdosStraus/BinaryRatioRigidity.lean:152:0: 'ErdosStraus.BinaryRatio.squarefree_ratio_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/BinaryRatioRigidity.lean:153:0: 'ErdosStraus.BinaryRatio.semiprime_without_integral_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/BinaryRatioRigidity.lean:154:0: 'ErdosStraus.BinaryRatio.universal_integral_ratio_iff_dvd_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3827/3893] Replayed ErdosStraus.BinaryExceptionExtremal
+info: ErdosStraus/BinaryExceptionExtremal.lean:305:0: 'ErdosStraus.BinaryExceptionExtremal.signed_length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/BinaryExceptionExtremal.lean:306:0: 'ErdosStraus.BinaryExceptionExtremal.pair_card_le_five_at_maximum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/BinaryExceptionExtremal.lean:307:0: 'ErdosStraus.BinaryExceptionExtremal.all_same_direction_at_maximum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/BinaryExceptionExtremal.lean:308:0: 'ErdosStraus.BinaryExceptionExtremal.generates_at_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3828/3893] Replayed ErdosStraus.WeightedResidueSieve
+info: ErdosStraus/WeightedResidueSieve.lean:36:0: 'ErdosStraus.FiniteSieve.weighted_residue_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3829/3893] Replayed ErdosStraus.FlexibleSieveCutoff
+info: ErdosStraus/FlexibleSieveCutoff.lean:93:0: 'ErdosStraus.SieveCutoff.eventual_power_cutoffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3830/3893] Replayed ErdosStraus.WeightedPrimeException
+info: ErdosStraus/WeightedPrimeException.lean:158:0: 'ErdosStraus.PrimeGapSieve.exceptions_of_prime_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3831/3893] Replayed ErdosStraus.ResidualGapFour
+info: ErdosStraus/ResidualGapFour.lean:161:0: 'ErdosStraus.BinomialShift.five_residual_exact_gap_of_few_shifted_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/ResidualGapFour.lean:162:0: 'ErdosStraus.BinomialShift.prescribed_gap_subprogression' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ResidualGapFour.lean:163:0: 'ErdosStraus.BinomialShift.residual_gap_four_prime_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3832/3893] Replayed ErdosStraus.ResidualGapFourUniform
+info: ErdosStraus/ResidualGapFourUniform.lean:90:0: 'ErdosStraus.BinomialShift.growing_numerators_exact_gap_of_few_shifted_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3833/3893] Replayed ErdosStraus.MinimumPrimeDenominator
+info: ErdosStraus/MinimumPrimeDenominator.lean:152:0: 'ErdosStraus.BinomialShift.minimal_ratio_cluster_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/MinimumPrimeDenominator.lean:153:0: 'ErdosStraus.BinomialShift.simultaneous_minimal_first_at_uniform_exponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/MinimumPrimeDenominator.lean:154:0: 'ErdosStraus.BinomialShift.simultaneous_minimal_first_of_prime_factor_sieve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3834/3893] Replayed ErdosStraus.ResidualGapFourSimultaneous
+info: ErdosStraus/ResidualGapFourSimultaneous.lean:83:0: 'ErdosStraus.BinomialShift.simultaneous_prescribed_gap_subprogression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/ResidualGapFourSimultaneous.lean:84:0: 'ErdosStraus.BinomialShift.residual_simultaneous_minimal_first_prime_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3835/3893] Replayed ErdosStraus.GapFourCriterion
+info: ErdosStraus/GapFourCriterion.lean:82:0: 'ErdosStraus.GapFour.four_times_unordered_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/GapFourCriterion.lean:137:0: 'ErdosStraus.GapFour.twice_squarefree_ratio_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/GapFourCriterion.lean:138:0: 'ErdosStraus.GapFour.mem_squarefreeRatios_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3850/4106] Replayed ErdosStraus.SplitPrimePolynomial
+info: ErdosStraus/SplitPrimePolynomial.lean:129:0: 'ErdosStraus.SplitPrimePolynomial.polynomial_root_prime_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3851/4106] Replayed ErdosStraus.SplitPrimeFirstDenominator
+info: ErdosStraus/SplitPrimeFirstDenominator.lean:123:0: 'ErdosStraus.BinomialShift.all_degrees_exact_first_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/SplitPrimeFirstDenominator.lean:124:0: 'ErdosStraus.BinomialShift.all_degrees_first_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/SplitPrimeFirstDenominator.lean:160:0: 'ErdosStraus.BinomialShift.all_degrees_first_denominator_of_congruence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/SplitPrimeFirstDenominator.lean:161:0: 'ErdosStraus.BinomialShift.all_degrees_gap_two_of_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3852/4106] Replayed ErdosStraus.ScaledFirstDenominator
+info: ErdosStraus/ScaledFirstDenominator.lean:107:0: 'ErdosStraus.BinomialShift.all_degrees_first_denominator_of_dvd_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3853/4106] Replayed ErdosStraus.IdealPrimeHarmonicSharp
+info: ErdosStraus/IdealPrimeHarmonicSharp.lean:99:0: 'ErdosStraus.IdealPrimeHarmonic.eventually_prime_ideal_harmonic_lower_additive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/IdealPrimeHarmonicSharp.lean:100:0: 'ErdosStraus.IdealPrimeHarmonic.eventually_degree_one_harmonic_lower_additive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3854/4106] Replayed ErdosStraus.IdealPrimeHarmonicUpper
+info: ErdosStraus/IdealPrimeHarmonicUpper.lean:191:0: 'ErdosStraus.IdealPrimeHarmonic.eventually_prime_ideal_harmonic_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3855/4106] Replayed ErdosStraus.IdealPrimeMertens
+info: ErdosStraus/IdealPrimeMertens.lean:30:0: 'ErdosStraus.IdealPrimeHarmonic.tendsto_prime_ideal_harmonic_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3856/4106] Replayed ErdosStraus.SeedRatioBlocks
+info: ErdosStraus/SeedRatioBlocks.lean:149:0: 'ErdosStraus.BinomialShift.small_squarefree_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/SeedRatioBlocks.lean:168:0: 'ErdosStraus.BinomialShift.exact_gap_multiplicity_of_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/SeedRatioBlocks.lean:169:0: 'ErdosStraus.BinomialShift.many_neutral_subsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/SeedRatioBlocks.lean:170:0: 'ErdosStraus.BinomialShift.seed_cluster_from_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3857/4106] Replayed ErdosStraus.SeededFirstDenominator
+info: ErdosStraus/SeededFirstDenominator.lean:181:0: 'ErdosStraus.BinomialShift.polynomial_seed_amplification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/SeededFirstDenominator.lean:182:0: 'ErdosStraus.BinomialShift.polynomial_amplifies_any_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/SeededFirstDenominator.lean:183:0: 'ErdosStraus.BinomialShift.polynomial_exact_gap_of_fixed_seed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3858/4106] Replayed ErdosStraus.Modules.PolynomialFamilies
+info: ErdosStraus/Modules/PolynomialFamilies.lean:40:0: 'ErdosStraus.PrimeHarmonic.eventually_reciprocal_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:41:0: 'ErdosStraus.BinomialShift.many_binomial_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:42:0: 'ErdosStraus.BinomialShift.quadratic_polynomial_logRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:43:0: 'ErdosStraus.BinomialShift.all_signed_binomial_logRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:44:0: 'ErdosStraus.BinomialShift.five_quadratic_logRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:45:0: 'ErdosStraus.BinomialShift.reducible_degree_le_five_logRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:46:0: 'ErdosStraus.BinomialShift.odd_polynomial_on_powers_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:47:0: 'ErdosStraus.BinomialShift.logRich_relative_prime_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:48:0: 'ErdosStraus.BinomialShift.simultaneous_five_quadratic_logRich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:49:0: 'ErdosStraus.BinomialShift.logRich_good_prime_progression_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:50:0: 'ErdosStraus.BinomialShift.simultaneous_prime_denominator_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:51:0: 'ErdosStraus.BinomialShift.residual_primes_polylog_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:52:0: 'ErdosStraus.BinomialShift.odd_polynomial_on_powers_logRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:53:0: 'ErdosStraus.BinomialShift.quadratic_almostPrimes_simultaneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:54:0: 'ErdosStraus.BinomialShift.negative_discriminant_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:55:0: 'ErdosStraus.BinomialShift.cubic_root_of_disc_nonsquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:56:0: 'ErdosStraus.BinomialShift.cubic_polynomial_logRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:57:0: 'ErdosStraus.BinomialShift.reducible_degree_le_seven_logRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:58:0: 'ErdosStraus.BinomialShift.rationally_reducible_degree_le_seven_logRich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:59:0: 'ErdosStraus.BinomialShift.cubic_substitution_logRatioRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:60:0: 'ErdosStraus.BinomialShift.quadratic_polynomial_logRatioRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:61:0: 'ErdosStraus.BinomialShift.quadratic_on_all_powers_logRich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:62:0: 'ErdosStraus.BinomialShift.cyclotomic_three_powers_logRatioRich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:63:0: 'ErdosStraus.BinomialShift.rational_quadratic_composition_logRich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:64:0: 'ErdosStraus.BinomialShift.eventually_irreducible_quartic_shifts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:65:0: 'ErdosStraus.BinomialShift.prime_ratio_clusters' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:66:0: 'ErdosStraus.BinomialShift.simultaneous_prime_squares_escape_every_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:67:0: 'ErdosStraus.BinomialShift.squares_not_logRatioRich_of_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:68:0: 'ErdosStraus.SplitPrimePolynomial.polynomial_root_prime_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:69:0: 'ErdosStraus.BinomialShift.all_degrees_exact_first_denominator_of_congruence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:70:0: 'ErdosStraus.BinomialShift.all_degrees_first_denominator_of_dvd_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:71:0: 'ErdosStraus.BinomialShift.five_residual_ratio_cluster_exceptional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:72:0: 'ErdosStraus.IdealPrimeHarmonic.tendsto_prime_ideal_harmonic_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/PolynomialFamilies.lean:73:0: 'ErdosStraus.BinomialShift.polynomial_amplifies_any_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3859/4106] Replayed ErdosStraus.SubsetProductFibers
+info: ErdosStraus/SubsetProductFibers.lean:161:0: 'ErdosStraus.SubsetProducts.word_subset_product_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/SubsetProductFibers.lean:162:0: 'ErdosStraus.SubsetProducts.wordCount_eq_subword_count' depends on axioms: [propext, Quot.sound]
+info: ErdosStraus/SubsetProductFibers.lean:163:0: 'ErdosStraus.SubsetProducts.subset_product_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/SubsetProductFibers.lean:276:0: 'ErdosStraus.BinomialShift.squarefree_minus_divisor_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/SubsetProductFibers.lean:277:0: 'ErdosStraus.BinomialShift.exact_gap_fixed_fraction_of_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3860/4106] Replayed ErdosStraus.AdjacentGapNine
+info: ErdosStraus/AdjacentGapNine.lean:199:0: 'ErdosStraus.AdjacentGapNine.squarefree_seed_of_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/AdjacentGapNine.lean:200:0: 'ErdosStraus.AdjacentGapNine.second_denominator_many_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/AdjacentGapNine.lean:201:0: 'ErdosStraus.AdjacentGapNine.three_factors_need_not_give_squarefree_seed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/AdjacentGapNine.lean:202:0: 'ErdosStraus.AdjacentGapNine.fraction_is_sharp_after_first_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3861/4106] Replayed ErdosStraus.Modules.BinaryExceptions
+info: ErdosStraus/Modules/BinaryExceptions.lean:28:0: 'ErdosStraus.BinaryRatio.universal_integral_ratio_iff_dvd_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/BinaryExceptions.lean:29:0: 'ErdosStraus.BinaryRatio.semiprime_without_integral_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/BinaryExceptions.lean:30:0: 'ErdosStraus.BinomialShift.exact_gap_fixed_fraction_of_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/BinaryExceptions.lean:31:0: 'ErdosStraus.BinaryNine.binary_nine_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/BinaryExceptions.lean:32:0: 'ErdosStraus.BinaryNine.reduced_exception_families' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/BinaryExceptions.lean:33:0: 'ErdosStraus.BinaryNine.nine_over_three_mul_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/BinaryExceptions.lean:34:0: 'ErdosStraus.BinaryNine.nine_over_nine_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/BinaryExceptions.lean:35:0: 'ErdosStraus.BinaryNine.binary_nine_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/BinaryExceptions.lean:36:0: 'ErdosStraus.BinaryExceptionProjection.box_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/BinaryExceptions.lean:37:0: 'ErdosStraus.BinaryExceptionProjection.quotient_box_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/BinaryExceptions.lean:38:0: 'ErdosStraus.BinaryExceptionProjection.zero_of_mem_free_subgroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/BinaryExceptions.lean:39:0: 'ErdosStraus.BinaryExceptionProjection.exception_difference_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/BinaryExceptions.lean:40:0: 'ErdosStraus.BinaryExceptionExtremal.signed_length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/BinaryExceptions.lean:41:0: 'ErdosStraus.BinaryExceptionExtremal.same_direction_of_nonperiodic_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/BinaryExceptions.lean:42:0: 'ErdosStraus.BinaryExceptionExtremal.all_same_direction_at_maximum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/BinaryExceptions.lean:43:0: 'ErdosStraus.BinaryExceptionExtremal.generates_at_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/BinaryExceptions.lean:44:0: 'ErdosStraus.BinomialShift.squarefree_residue_divisor_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3863/4106] Replayed ErdosStraus.ShiftedPrimeFactors
+info: ErdosStraus/ShiftedPrimeFactors.lean:114:0: 'ErdosStraus.PrimeGapSieve.few_shifted_factors_for_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3864/4106] Replayed ErdosStraus.PrimeGapSieve
+info: ErdosStraus/PrimeGapSieve.lean:19:0: 'ErdosStraus.PrimeGapSieve.few_shifted_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3865/4106] Replayed ErdosStraus.MinimumPrimeProportion
+info: ErdosStraus/MinimumPrimeProportion.lean:92:0: 'ErdosStraus.BinomialShift.prime_count_interval_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/MinimumPrimeProportion.lean:93:0: 'ErdosStraus.BinomialShift.relative_minimal_first_of_exception_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/MinimumPrimeProportion.lean:94:0: 'ErdosStraus.BinomialShift.relative_minimal_first_of_prime_factor_sieve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/MinimumPrimeProportion.lean:95:0: 'ErdosStraus.BinomialShift.tendsto_minimal_prime_exceptions_of_factor_sieve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3866/4106] Replayed ErdosStraus.MinimumPrimeHarmonic
+info: ErdosStraus/MinimumPrimeHarmonic.lean:146:0: 'ErdosStraus.BinomialShift.summable_minimal_prime_exceptions_of_factor_sieve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/MinimumPrimeHarmonic.lean:147:0: 'ErdosStraus.BinomialShift.minimal_prime_harmonic_density_of_factor_sieve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3867/4106] Replayed ErdosStraus.PrimeMinimumResults
+info: ErdosStraus/PrimeMinimumResults.lean:64:0: 'ErdosStraus.BinomialShift.simultaneous_minimum_at_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMinimumResults.lean:65:0: 'ErdosStraus.BinomialShift.simultaneous_minimum_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMinimumResults.lean:66:0: 'ErdosStraus.BinomialShift.relative_simultaneous_minimum_at_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimeMinimumResults.lean:67:0: 'ErdosStraus.BinomialShift.minimum_harmonic_density_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMinimumResults.lean:68:0: 'ErdosStraus.BinomialShift.five_residual_minimum_at_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMinimumResults.lean:69:0: 'ErdosStraus.BinomialShift.growing_numerators_at_gap_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3868/4106] Replayed ErdosStraus.GapFourCriterionFamily
+info: ErdosStraus/GapFourCriterionFamily.lean:99:0: 'ErdosStraus.GapFour.failure_implies_shifted_sum_of_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/GapFourCriterionFamily.lean:100:0: 'ErdosStraus.GapFour.no_first_of_primitive_sum_of_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/GapFourCriterionFamily.lean:101:0: 'ErdosStraus.GapFour.gapFourFamily_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/GapFourCriterionFamily.lean:102:0: 'ErdosStraus.GapFour.gapFourFamily_no_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/GapFourCriterionFamily.lean:103:0: 'ErdosStraus.GapFour.gapFourFamily_residual_clusters' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3869/4106] Replayed ErdosStraus.GapFourStrictCount
+info: ErdosStraus/GapFourStrictCount.lean:98:0: 'ErdosStraus.GapFour.strictFirstCount_eq_three_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/GapFourStrictCount.lean:151:0: 'ErdosStraus.GapFour.bias_mul_three_pow_inert_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/GapFourStrictCount.lean:152:0: 'ErdosStraus.GapFour.strictFirstCount_divisor_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/GapFourStrictCount.lean:153:0: 'ErdosStraus.GapFour.strictFirstCount_relative_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3870/4106] Replayed ErdosStraus.GapFourAsymptotic
+info: ErdosStraus/GapFourAsymptotic.lean:58:0: 'ErdosStraus.GapFour.quantitative_minimum_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3871/4106] Replayed ErdosStraus.SharpGapFourTransfer
+info: ErdosStraus/SharpGapFourTransfer.lean:58:0: 'ErdosStraus.GapFour.residual_many_clusters_without_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3872/4106] Replayed ErdosStraus.Modules.MinimumDenominators
+info: ErdosStraus/Modules/MinimumDenominators.lean:24:0: 'ErdosStraus.PrimeGapSieve.few_shifted_factors_for_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/MinimumDenominators.lean:25:0: 'ErdosStraus.BinomialShift.simultaneous_minimum_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/MinimumDenominators.lean:26:0: 'ErdosStraus.BinomialShift.minimum_harmonic_density_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/MinimumDenominators.lean:27:0: 'ErdosStraus.BinomialShift.five_residual_minimum_at_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/MinimumDenominators.lean:28:0: 'ErdosStraus.GapFour.strictFirstCount_eq_three_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/MinimumDenominators.lean:29:0: 'ErdosStraus.GapFour.quantitative_minimum_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/MinimumDenominators.lean:30:0: 'ErdosStraus.GapFour.residual_many_clusters_without_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/MinimumDenominators.lean:31:0: 'ErdosStraus.GapFour.twice_squarefree_ratio_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/MinimumDenominators.lean:32:0: 'ErdosStraus.GapFour.gapFourFamily_residual_clusters' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3873/4106] Replayed ErdosStraus.FourPrimeFourierDepth
+info: ErdosStraus/FourPrimeFourierDepth.lean:140:0: 'ErdosStraus.FourPrimeFourierDepth.fourier_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/FourPrimeFourierDepth.lean:141:0: 'ErdosStraus.FourPrimeFourierDepth.relative_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/FourPrimeFourierDepth.lean:142:0: 'ErdosStraus.FourPrimeFourierDepth.many_ways_of_small_spectrum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3874/4106] Replayed ErdosStraus.FourPrimeDivisorFibers
+info: ErdosStraus/FourPrimeDivisorFibers.lean:62:0: 'ErdosStraus.FourPrimeDivisorFibers.typeI_of_twisted_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/FourPrimeDivisorFibers.lean:63:0: 'ErdosStraus.FourPrimeDivisorFibers.many_typeI_of_residue_seed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3875/4106] Replayed ErdosStraus.FourPrimeTypeIDensity
+info: ErdosStraus/FourPrimeTypeIDensity.lean:265:0: 'ErdosStraus.FourPrimeTypeIDensity.few_shifted_factors_in_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/FourPrimeTypeIDensity.lean:266:0: 'ErdosStraus.FourPrimeTypeIDensity.typeI_shifted_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/FourPrimeTypeIDensity.lean:267:0: 'ErdosStraus.FourPrimeTypeIDensity.typeI_shifted_primes_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3876/4106] Replayed ErdosStraus.FourPrimeFixedWindow
+info: ErdosStraus/FourPrimeFixedWindow.lean:173:0: 'ErdosStraus.FourPrimeFixedWindow.simultaneous_fixed_window_typeII' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/FourPrimeFixedWindow.lean:219:0: 'ErdosStraus.FourPrimeFixedWindow.fixed_window_typeII_density_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3877/4106] Replayed ErdosStraus.FourPrimeBothTypes
+info: ErdosStraus/FourPrimeBothTypes.lean:228:0: 'ErdosStraus.FourPrimeBothTypes.simultaneous_fixed_window_both_types' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/FourPrimeBothTypes.lean:229:0: 'ErdosStraus.FourPrimeBothTypes.fixed_window_both_types_density_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3881/4106] Replayed ErdosStraus.FourPrimeGrowingWindow
+info: ErdosStraus/FourPrimeGrowingWindow.lean:36:0: 'ErdosStraus.FourPrimeGrowingWindow.growing_window_both_types' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3882/4106] Replayed ErdosStraus.ConsecutiveSieveHeight
+info: ErdosStraus/ConsecutiveSieveHeight.lean:196:0: 'ErdosStraus.ConsecutiveSieveHeight.completion_with_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ConsecutiveSieveHeight.lean:197:0: 'ErdosStraus.ConsecutiveSieveHeight.near_quadratic_prime_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3883/4106] Replayed ErdosStraus.ConsecutiveSieveHeightLaw
+info: ErdosStraus/ConsecutiveSieveHeightLaw.lean:119:0: 'ErdosStraus.ConsecutiveSieveHeight.height_index_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ConsecutiveSieveHeightLaw.lean:120:0: 'ErdosStraus.ConsecutiveSieveHeight.height_index_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ConsecutiveSieveHeightLaw.lean:121:0: 'ErdosStraus.ConsecutiveSieveHeight.typeI_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ConsecutiveSieveHeightLaw.lean:160:0: 'ErdosStraus.ConsecutiveSieveHeight.first_height_threshold_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3884/4106] Replayed ErdosStraus.PrimePositionCounts
+info: ErdosStraus/PrimePositionCounts.lean:189:0: 'ErdosStraus.PrimePositionCounts.free_denominator_precedes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionCounts.lean:190:0: 'ErdosStraus.PrimePositionCounts.typeI_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionCounts.lean:191:0: 'ErdosStraus.PrimePositionCounts.typeII_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionCounts.lean:192:0: 'ErdosStraus.PrimePositionCounts.exact_type_ratio_of_prime_residue_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3885/4106] Replayed ErdosStraus.ActualDivisorSpectrum
+info: ErdosStraus/ActualDivisorSpectrum.lean:113:0: 'ErdosStraus.ActualDivisorSpectrum.count_by_characters' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ActualDivisorSpectrum.lean:114:0: 'ErdosStraus.ActualDivisorSpectrum.three_term_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ActualDivisorSpectrum.lean:115:0: 'ErdosStraus.ActualDivisorSpectrum.relative_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ActualDivisorSpectrum.lean:116:0: 'ErdosStraus.ActualDivisorSpectrum.spectral_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3886/4106] Replayed ErdosStraus.PrimePositionPoissonKernel
+info: ErdosStraus/PrimePositionPoissonKernel.lean:124:0: 'ErdosStraus.PrimePositionPoissonKernel.haar_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionPoissonKernel.lean:125:0: 'ErdosStraus.PrimePositionPoissonKernel.haar_pair_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionPoissonKernel.lean:126:0: 'ErdosStraus.PrimePositionPoissonKernel.poisson_haar_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionPoissonKernel.lean:127:0: 'ErdosStraus.PrimePositionPoissonKernel.poisson_signed_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionPoissonKernel.lean:128:0: 'ErdosStraus.PrimePositionPoissonKernel.target_average_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionPoissonKernel.lean:129:0: 'ErdosStraus.PrimePositionPoissonKernel.nonidentity_pair_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3887/4106] Replayed ErdosStraus.Modules.PrimeWindows
+info: ErdosStraus/Modules/PrimeWindows.lean:30:0: 'ErdosStraus.FourPrimeShifts.typeI_of_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeWindows.lean:31:0: 'ErdosStraus.FourPrimeShifts.typeII_of_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeWindows.lean:32:0: 'ErdosStraus.FourPrimeShifts.quadratic_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeWindows.lean:33:0: 'ErdosStraus.FourPrimeShifts.quartic_square_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeWindows.lean:34:0: 'ErdosStraus.PrimeDensityDiagonal.increasing_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeWindows.lean:35:0: 'ErdosStraus.FourPrimeGrowingWindow.growing_window_both_types' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/PrimeWindows.lean:36:0: 'ErdosStraus.ConsecutiveSieveHeight.residual_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeWindows.lean:37:0: 'ErdosStraus.ConsecutiveSieveHeight.many_small_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeWindows.lean:38:0: 'ErdosStraus.ConsecutiveSieveHeight.short_height_of_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeWindows.lean:39:0: 'ErdosStraus.PrimePositionPoissonKernel.haar_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3888/4106] Replayed ErdosStraus.PrimePositionCubicSymmetry
+info: ErdosStraus/PrimePositionCubicSymmetry.lean:116:0: 'ErdosStraus.PrimePositionCubicSymmetry.transform_zero_of_cubic_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionCubicSymmetry.lean:117:0: 'ErdosStraus.PrimePositionCubicSymmetry.cubic_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionCubicSymmetry.lean:118:0: 'ErdosStraus.PrimePositionCubicSymmetry.cubic_subgroup_rotation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionCubicSymmetry.lean:119:0: 'ErdosStraus.PrimePositionCubicSymmetry.gap_seven_type_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3889/4106] Replayed ErdosStraus.SquareDivisorTail
+info: ErdosStraus/SquareDivisorTail.lean:81:0: 'ErdosStraus.SquareDivisorTail.count_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/SquareDivisorTail.lean:83:0: 'ErdosStraus.SquareDivisorTail.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3890/4106] Replayed ErdosStraus.PrimePositionSimpleFactors
+info: ErdosStraus/PrimePositionSimpleFactors.lean:127:0: 'ErdosStraus.PrimePositionSimpleFactors.few_without_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionSimpleFactors.lean:128:0: 'ErdosStraus.PrimePositionSimpleFactors.zero_of_few' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3891/4106] Replayed ErdosStraus.PrimePositionCubicProgressions
+info: ErdosStraus/PrimePositionCubicProgressions.lean:131:0: 'ErdosStraus.PrimePositionCubicProgressions.sevenWitness_of_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionCubicProgressions.lean:132:0: 'ErdosStraus.PrimePositionCubicProgressions.few_unmarked_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionCubicProgressions.lean:133:0: 'ErdosStraus.PrimePositionCubicProgressions.few_exceptions_of_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionCubicProgressions.lean:134:0: 'ErdosStraus.PrimePositionCubicProgressions.primeShare_zero_of_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionCubicProgressions.lean:135:0: 'ErdosStraus.PrimePositionCubicProgressions.balanced_on_two_progressions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionCubicProgressions.lean:136:0: 'ErdosStraus.PrimePositionCubicProgressions.arbitrarily_large_balanced_in_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionCubicProgressions.lean:137:0: 'ErdosStraus.PrimePositionCubicProgressions.few_unbalanced_square_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionCubicProgressions.lean:138:0: 'ErdosStraus.PrimePositionCubicProgressions.unbalanced_square_primes_density_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3892/4106] Replayed ErdosStraus.PrimePositionSevenInequality
+info: ErdosStraus/PrimePositionSevenInequality.lean:217:0: 'ErdosStraus.PrimePositionSevenInequality.gap_seven_exact_bias' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionSevenInequality.lean:218:0: 'ErdosStraus.PrimePositionSevenInequality.gap_seven_nonsquare_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionSevenInequality.lean:219:0: 'ErdosStraus.PrimePositionSevenInequality.gap_seven_typeI_lt_twice_typeII' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3893/4106] Replayed ErdosStraus.PrimePositionCubicClassification
+info: ErdosStraus/PrimePositionCubicClassification.lean:63:0: 'ErdosStraus.PrimePositionCubicClassification.few_classification_exceptions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionCubicClassification.lean:64:0: 'ErdosStraus.PrimePositionCubicClassification.seven_classification_exceptions_density_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [3955/4106] Replayed PrimeNumberTheoremAnd.Wiener
+warning: PrimeNumberTheoremAnd/Wiener.lean:1582:13: `mul_lt_mul_right` has been deprecated: Use `mul_lt_mul_iff_left₀` instead
+warning: PrimeNumberTheoremAnd/Wiener.lean:2284:6: declaration uses 'sorry'
+warning: PrimeNumberTheoremAnd/Wiener.lean:2309:6: declaration uses 'sorry'
+warning: PrimeNumberTheoremAnd/Wiener.lean:2331:6: declaration uses 'sorry'
+ℹ [3956/4106] Replayed ErdosStraus.PrimePositionAP
+info: ErdosStraus/PrimePositionAP.lean:81:0: 'ErdosStraus.PrimePositionAP.mangoldt_in_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionAP.lean:82:0: 'ErdosStraus.PrimePositionAP.theta_in_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3957/4106] Replayed ErdosStraus.PrimePositionUnweight
+info: ErdosStraus/PrimePositionUnweight.lean:88:0: 'ErdosStraus.PrimePositionUnweight.unweight_prime_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3958/4106] Replayed ErdosStraus.PrimePositionAPCount
+info: ErdosStraus/PrimePositionAPCount.lean:18:0: 'ErdosStraus.PrimePositionAPCount.count_in_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3959/4106] Replayed ErdosStraus.PrimePositionHalfDensity
+info: ErdosStraus/PrimePositionHalfDensity.lean:175:0: 'ErdosStraus.PrimePositionHalfDensity.balancedShare_tendsto_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3960/4106] Replayed ErdosStraus.PrimePositionPositiveHalf
+info: ErdosStraus/PrimePositionPositiveHalf.lean:161:0: 'ErdosStraus.PrimePositionPositiveHalf.log_rich_balanced_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionPositiveHalf.lean:162:0: 'ErdosStraus.PrimePositionPositiveHalf.fixed_rich_balanced_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3961/4106] Replayed ErdosStraus.PrimePositionSevenGCD
+info: ErdosStraus/PrimePositionSevenGCD.lean:176:0: 'ErdosStraus.PrimePositionSevenGCD.gap_seven_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionSevenGCD.lean:177:0: 'ErdosStraus.PrimePositionSevenGCD.gcd_identity_iff_nonresidue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionSevenGCD.lean:178:0: 'ErdosStraus.PrimePositionSevenGCD.few_gcd_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionSevenGCD.lean:179:0: 'ErdosStraus.PrimePositionSevenGCD.positive_gcd_share_tendsto_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3962/4106] Replayed ErdosStraus.PrimePositionThreeExact
+info: ErdosStraus/PrimePositionThreeExact.lean:184:0: 'ErdosStraus.PrimePositionThreeExact.divisor_sum_square_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionThreeExact.lean:185:0: 'ErdosStraus.PrimePositionThreeExact.signed_divisor_sum_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionThreeExact.lean:186:0: 'ErdosStraus.PrimePositionThreeExact.square_residue_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionThreeExact.lean:187:0: 'ErdosStraus.PrimePositionThreeExact.gap_three_count_formulas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionThreeExact.lean:188:0: 'ErdosStraus.PrimePositionThreeExact.first_balanced_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionThreeExact.lean:189:0: 'ErdosStraus.PrimePositionThreeExact.first_strict_of_nonresidue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3963/4106] Replayed ErdosStraus.PrimePositionResidueDensity
+info: ErdosStraus/PrimePositionResidueDensity.lean:110:0: 'ErdosStraus.PrimePositionResidueDensity.classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionResidueDensity.lean:111:0: 'ErdosStraus.PrimePositionResidueDensity.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionResidueDensity.lean:112:0: 'ErdosStraus.PrimePositionResidueDensity.union_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionResidueDensity.lean:113:0: 'ErdosStraus.PrimePositionResidueDensity.relative_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3964/4106] Replayed ErdosStraus.PrimePositionFiveSieve
+info: ErdosStraus/PrimePositionFiveSieve.lean:66:0: 'ErdosStraus.PrimePositionFiveSieve.factor_at_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionFiveSieve.lean:67:0: 'ErdosStraus.PrimePositionFiveSieve.few_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionFiveSieve.lean:68:0: 'ErdosStraus.PrimePositionFiveSieve.missing_density_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3965/4106] Replayed ErdosStraus.PrimePositionDoubleLaw
+info: ErdosStraus/PrimePositionDoubleLaw.lean:112:0: 'ErdosStraus.PrimePositionDoubleLaw.density_from_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3966/4106] Replayed ErdosStraus.PrimePositionFiveExact
+info: ErdosStraus/PrimePositionFiveExact.lean:253:0: 'ErdosStraus.PrimePositionFiveExact.five_four_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionFiveExact.lean:254:0: 'ErdosStraus.PrimePositionFiveExact.five_four_unequal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionFiveExact.lean:255:0: 'ErdosStraus.PrimePositionFiveExact.five_nonsquare_discrepancy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionFiveExact.lean:256:0: 'ErdosStraus.PrimePositionFiveExact.five_nonsquare_greater' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionFiveExact.lean:257:0: 'ErdosStraus.PrimePositionFiveExact.second_five_classified' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3967/4106] Replayed ErdosStraus.PrimePositionThreeEighths
+info: ErdosStraus/PrimePositionThreeEighths.lean:98:0: 'ErdosStraus.PrimePositionThreeEighths.exact_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionThreeEighths.lean:99:0: 'ErdosStraus.PrimePositionThreeEighths.second_doubles_three_eighths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionThreeEighths.lean:100:0: 'ErdosStraus.PrimePositionThreeEighths.first_two_joint_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionThreeEighths.lean:101:0: 'ErdosStraus.PrimePositionThreeEighths.class_one_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionThreeEighths.lean:102:0: 'ErdosStraus.PrimePositionThreeEighths.class_three_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionThreeEighths.lean:103:0: 'ErdosStraus.PrimePositionThreeEighths.many_first_two_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3968/4106] Replayed ErdosStraus.PrimePositionQuinticSymmetry
+info: ErdosStraus/PrimePositionQuinticSymmetry.lean:110:0: 'ErdosStraus.PrimePositionQuinticSymmetry.transform_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionQuinticSymmetry.lean:111:0: 'ErdosStraus.PrimePositionQuinticSymmetry.rotation_of_local_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionQuinticSymmetry.lean:112:0: 'ErdosStraus.PrimePositionQuinticSymmetry.gap_eleven_type_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3969/4106] Replayed ErdosStraus.PrimePositionElevenLower
+info: ErdosStraus/PrimePositionElevenLower.lean:187:0: 'ErdosStraus.PrimePositionElevenLower.third_liminf_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionElevenLower.lean:188:0: 'ErdosStraus.PrimePositionElevenLower.of_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionElevenLower.lean:189:0: 'ErdosStraus.PrimePositionElevenLower.witnessed_implies_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionElevenLower.lean:190:0: 'ErdosStraus.PrimePositionElevenLower.witnessed_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionElevenLower.lean:191:0: 'ErdosStraus.PrimePositionElevenLower.third_conditional_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3970/4106] Replayed ErdosStraus.PrimePositionCRTProduct
+info: ErdosStraus/PrimePositionCRTProduct.lean:164:0: 'ErdosStraus.PrimePositionCRTProduct.unrestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionCRTProduct.lean:165:0: 'ErdosStraus.PrimePositionCRTProduct.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionCRTProduct.lean:166:0: 'ErdosStraus.PrimePositionCRTProduct.fiber_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionCRTProduct.lean:167:0: 'ErdosStraus.PrimePositionCRTProduct.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionCRTProduct.lean:168:0: 'ErdosStraus.PrimePositionCRTProduct.and_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionCRTProduct.lean:169:0: 'ErdosStraus.PrimePositionCRTProduct.diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionCRTProduct.lean:170:0: 'ErdosStraus.PrimePositionCRTProduct.divisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionCRTProduct.lean:171:0: 'ErdosStraus.PrimePositionCRTProduct.exact_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionCRTProduct.lean:172:0: 'ErdosStraus.PrimePositionCRTProduct.avoid_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3971/4106] Replayed ErdosStraus.PrimePositionFiniteMarks
+info: ErdosStraus/PrimePositionFiniteMarks.lean:71:0: 'ErdosStraus.PrimePositionFiniteMarks.allowed_levels' depends on axioms: [propext, Quot.sound]
+info: ErdosStraus/PrimePositionFiniteMarks.lean:72:0: 'ErdosStraus.PrimePositionFiniteMarks.fiber_of_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionFiniteMarks.lean:73:0: 'ErdosStraus.PrimePositionFiniteMarks.has_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionFiniteMarks.lean:74:0: 'ErdosStraus.PrimePositionFiniteMarks.primes_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionFiniteMarks.lean:75:0: 'ErdosStraus.PrimePositionFiniteMarks.primes_coprime' depends on axioms: [propext]
+info: ErdosStraus/PrimePositionFiniteMarks.lean:76:0: 'ErdosStraus.PrimePositionFiniteMarks.primes_eligible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionFiniteMarks.lean:77:0: 'ErdosStraus.PrimePositionFiniteMarks.weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3972/4106] Replayed ErdosStraus.PrimePositionElevenBridge
+info: ErdosStraus/PrimePositionElevenBridge.lean:114:0: 'ErdosStraus.PrimePositionElevenBridge.certified_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionElevenBridge.lean:115:0: 'ErdosStraus.PrimePositionElevenBridge.add_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionElevenBridge.lean:116:0: 'ErdosStraus.PrimePositionElevenBridge.certified_implies_doubles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionElevenBridge.lean:117:0: 'ErdosStraus.PrimePositionElevenBridge.eventually_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3973/4106] Replayed ErdosStraus.PrimePositionElevenValuation
+info: ErdosStraus/PrimePositionElevenValuation.lean:51:0: 'ErdosStraus.PrimePositionElevenValuation.valuation_in_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionElevenValuation.lean:52:0: 'ErdosStraus.PrimePositionElevenValuation.doubles_of_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3974/4106] Replayed ErdosStraus.PrimePositionSixteenPercent
+info: ErdosStraus/PrimePositionSixteenPercent.lean:95:0: 'ErdosStraus.PrimePositionSixteenPercent.finite_list_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionSixteenPercent.lean:96:0: 'ErdosStraus.PrimePositionSixteenPercent.finite_witness_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionSixteenPercent.lean:97:0: 'ErdosStraus.PrimePositionSixteenPercent.third_sixteen_percent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionSixteenPercent.lean:98:0: 'ErdosStraus.PrimePositionSixteenPercent.many_third_sixteen_percent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3975/4106] Replayed ErdosStraus.PrimePositionNineExact
+info: ErdosStraus/PrimePositionNineExact.lean:120:0: 'ErdosStraus.PrimePositionNineExact.square_lifts_equidistributed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionNineExact.lean:121:0: 'ErdosStraus.PrimePositionNineExact.gap_nine_count_formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionNineExact.lean:122:0: 'ErdosStraus.PrimePositionNineExact.third_doubles_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3976/4106] Replayed ErdosStraus.PrimePositionNineGCD
+info: ErdosStraus/PrimePositionNineGCD.lean:64:0: 'ErdosStraus.PrimePositionNineGCD.gap_nine_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3977/4106] Replayed ErdosStraus.PrimePositionNineSieve
+info: ErdosStraus/PrimePositionNineSieve.lean:38:0: 'ErdosStraus.PrimePositionNineSieve.factor_at_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionNineSieve.lean:39:0: 'ErdosStraus.PrimePositionNineSieve.few_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionNineSieve.lean:40:0: 'ErdosStraus.PrimePositionNineSieve.missing_density_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3978/4106] Replayed ErdosStraus.PrimePositionNineHalf
+info: ErdosStraus/PrimePositionNineHalf.lean:135:0: 'ErdosStraus.PrimePositionNineHalf.classified_of_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionNineHalf.lean:136:0: 'ErdosStraus.PrimePositionNineHalf.few_classification_exceptions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionNineHalf.lean:137:0: 'ErdosStraus.PrimePositionNineHalf.quarter_of_marked_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionNineHalf.lean:138:0: 'ErdosStraus.PrimePositionNineHalf.half_of_branch_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionNineHalf.lean:139:0: 'ErdosStraus.PrimePositionNineHalf.third_branch_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionNineHalf.lean:140:0: 'ErdosStraus.PrimePositionNineHalf.third_conditional_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionNineHalf.lean:141:0: 'ErdosStraus.PrimePositionNineHalf.second_third_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3979/4106] Replayed ErdosStraus.PrimePositionParity
+info: ErdosStraus/PrimePositionParity.lean:200:0: 'ErdosStraus.PrimePositionParity.odd_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionParity.lean:201:0: 'ErdosStraus.PrimePositionParity.even_opposite_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionParity.lean:202:0: 'ErdosStraus.PrimePositionParity.negative_identity_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionParity.lean:203:0: 'ErdosStraus.PrimePositionParity.typeI_odd_of_negative_period' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionParity.lean:204:0: 'ErdosStraus.PrimePositionParity.typeI_odd_of_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionParity.lean:205:0: 'ErdosStraus.PrimePositionParity.third_not_doubles_of_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionParity.lean:206:0: 'ErdosStraus.PrimePositionParity.third_not_doubles_of_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3980/4106] Replayed ErdosStraus.PrimePositionThreePowerTower
+info: ErdosStraus/PrimePositionThreePowerTower.lean:129:0: 'ErdosStraus.PrimePositionThreePowerTower.exact_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionThreePowerTower.lean:200:0: 'ErdosStraus.PrimePositionThreePowerTower.gap_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionThreePowerTower.lean:201:0: 'ErdosStraus.PrimePositionThreePowerTower.equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3981/4106] Replayed ErdosStraus.PrimePositionThreePowerDensity
+info: ErdosStraus/PrimePositionThreePowerDensity.lean:123:0: 'ErdosStraus.PrimePositionThreePowerDensity.missing_density_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionThreePowerDensity.lean:124:0: 'ErdosStraus.PrimePositionThreePowerDensity.marks_of_witnesses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionThreePowerDensity.lean:125:0: 'ErdosStraus.PrimePositionThreePowerDensity.prime_discrepancy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionThreePowerDensity.lean:126:0: 'ErdosStraus.PrimePositionThreePowerDensity.synchronized_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3982/4106] Replayed ErdosStraus.PrimePositionThreePowerLaw
+info: ErdosStraus/PrimePositionThreePowerLaw.lean:112:0: 'ErdosStraus.PrimePositionThreePowerLaw.synchronized_quarters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionThreePowerLaw.lean:113:0: 'ErdosStraus.PrimePositionThreePowerLaw.growing_synchronization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3983/4106] Replayed ErdosStraus.PrimePositionThreePowerErrors
+info: ErdosStraus/PrimePositionThreePowerErrors.lean:74:0: 'ErdosStraus.PrimePositionThreePowerErrors.few_discrepancy_exceptions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3984/4106] Replayed ErdosStraus.PrimePositionRuns
+info: ErdosStraus/PrimePositionRuns.lean:81:0: 'ErdosStraus.PrimePositionRuns.doubles_of_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRuns.lean:82:0: 'ErdosStraus.PrimePositionRuns.simultaneous_doubling_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3985/4106] Replayed ErdosStraus.PrimePositionCountLift
+info: ErdosStraus/PrimePositionCountLift.lean:71:0: 'ErdosStraus.PrimePositionCountLift.counts_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionCountLift.lean:72:0: 'ErdosStraus.PrimePositionCountLift.counts_on_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionCountLift.lean:73:0: 'ErdosStraus.PrimePositionCountLift.seed_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3986/4106] Replayed ErdosStraus.PrimePositionMarkedRun
+info: ErdosStraus/PrimePositionMarkedRun.lean:157:0: 'ErdosStraus.PrimePositionMarkedRun.coprime_marked_run_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionMarkedRun.lean:158:0: 'ErdosStraus.PrimePositionMarkedRun.marked_run_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionMarkedRun.lean:159:0: 'ErdosStraus.PrimePositionMarkedRun.marked_run_counts_of_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3987/4106] Replayed ErdosStraus.PrimePositionRunProgression
+info: ErdosStraus/PrimePositionRunProgression.lean:131:0: 'ErdosStraus.PrimePositionRunProgression.uniform_positive_runs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3988/4106] Replayed ErdosStraus.PrimePositionDyadicAP
+info: ErdosStraus/PrimePositionDyadicAP.lean:91:0: 'ErdosStraus.PrimePositionDyadicAP.dyadic_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionDyadicAP.lean:92:0: 'ErdosStraus.PrimePositionDyadicAP.abundant' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3989/4106] Replayed ErdosStraus.PrimePositionAbundantRuns
+info: ErdosStraus/PrimePositionAbundantRuns.lean:97:0: 'ErdosStraus.PrimePositionAbundantRuns.every_fixed_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionAbundantRuns.lean:98:0: 'ErdosStraus.PrimePositionAbundantRuns.abundant_growing_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3990/4106] Replayed ErdosStraus.PrimePositionWindowModulus
+info: ErdosStraus/PrimePositionWindowModulus.lean:111:0: 'ErdosStraus.PrimePositionWindowModulus.modulus_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionWindowModulus.lean:112:0: 'ErdosStraus.PrimePositionWindowModulus.dvd_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionWindowModulus.lean:113:0: 'ErdosStraus.PrimePositionWindowModulus.log_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionWindowModulus.lean:114:0: 'ErdosStraus.PrimePositionWindowModulus.log_modulus_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionWindowModulus.lean:115:0: 'ErdosStraus.PrimePositionWindowModulus.totient_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3991/4106] Replayed ErdosStraus.PrimePositionTriangleDensity
+info: ErdosStraus/PrimePositionTriangleDensity.lean:78:0: 'ErdosStraus.PrimePositionTriangleDensity.triangle_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionTriangleDensity.lean:79:0: 'ErdosStraus.PrimePositionTriangleDensity.triangle_density_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionTriangleDensity.lean:80:0: 'ErdosStraus.PrimePositionTriangleDensity.triangle_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3992/4106] Replayed ErdosStraus.PrimePositionWindowDensity
+info: ErdosStraus/PrimePositionWindowDensity.lean:60:0: 'ErdosStraus.PrimePositionWindowDensity.identity_class_density_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionWindowDensity.lean:61:0: 'ErdosStraus.PrimePositionWindowDensity.identity_class_rich_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3995/4106] Replayed ErdosStraus.PrimePositionCompositeRun
+info: ErdosStraus/PrimePositionCompositeRun.lean:192:0: 'ErdosStraus.PrimePositionCompositeRun.explicit_modulus_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionCompositeRun.lean:193:0: 'ErdosStraus.PrimePositionCompositeRun.modulus_le_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionCompositeRun.lean:194:0: 'ErdosStraus.PrimePositionCompositeRun.modulus_le_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionCompositeRun.lean:251:0: 'ErdosStraus.PrimePositionCompositeRun.log_modulus_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3996/4106] Replayed ErdosStraus.PrimePositionCompositeCost
+info: ErdosStraus/PrimePositionCompositeCost.lean:127:0: 'ErdosStraus.PrimePositionCompositeCost.log_common_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionCompositeCost.lean:128:0: 'ErdosStraus.PrimePositionCompositeCost.log_modulus_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3997/4106] Replayed ErdosStraus.PrimePositionScaleCounts
+info: ErdosStraus/PrimePositionScaleCounts.lean:122:0: 'ErdosStraus.PrimePositionScaleCounts.typeII_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionScaleCounts.lean:123:0: 'ErdosStraus.PrimePositionScaleCounts.typeI_scale_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionScaleCounts.lean:124:0: 'ErdosStraus.PrimePositionScaleCounts.typeI_le_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3998/4106] Replayed ErdosStraus.PrimitiveScaleCounts
+info: ErdosStraus/PrimitiveScaleCounts.lean:88:0: 'ErdosStraus.PrimitiveScaleCounts.gcdFiberEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimitiveScaleCounts.lean:89:0: 'ErdosStraus.PrimitiveScaleCounts.typeI_divisor_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimitiveScaleCounts.lean:90:0: 'ErdosStraus.PrimitiveScaleCounts.typeI_supermodular' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3999/4106] Replayed ErdosStraus.ScaledDivisorCount
+info: ErdosStraus/ScaledDivisorCount.lean:164:0: 'ErdosStraus.ScaledDivisorCount.exact_scaled_typeI' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4000/4106] Replayed ErdosStraus.ScaleAmplification
+info: ErdosStraus/ScaleAmplification.lean:152:0: 'ErdosStraus.ScaleAmplification.labelled_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ScaleAmplification.lean:153:0: 'ErdosStraus.ScaleAmplification.typeI_amplifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ScaleAmplification.lean:154:0: 'ErdosStraus.ScaleAmplification.typeI_amplifies_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ScaleAmplification.lean:155:0: 'ErdosStraus.ScaleAmplification.typeI_add_of_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4001/4106] Replayed ErdosStraus.PrimeFactorClassDensity
+info: ErdosStraus/PrimeFactorClassDensity.lean:36:0: 'ErdosStraus.PrimeFactorClassDensity.many_prime_divisors_in_progression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimeFactorClassDensity.lean:37:0: 'ErdosStraus.PrimeFactorClassDensity.many_prime_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4002/4106] Replayed ErdosStraus.ScaleAmplificationDensity
+info: ErdosStraus/ScaleAmplificationDensity.lean:48:0: 'ErdosStraus.ScaleAmplification.density_one_amplification' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4003/4106] Replayed ErdosStraus.ScaleThirteen
+info: ErdosStraus/ScaleThirteen.lean:39:0: 'ErdosStraus.ScaleThirteen.base_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ScaleThirteen.lean:40:0: 'ErdosStraus.ScaleThirteen.both_at_every_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ScaleThirteen.lean:41:0: 'ErdosStraus.ScaleThirteen.many_one_in_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4004/4106] Replayed ErdosStraus.ScaleThirteenDivisors
+info: ErdosStraus/ScaleThirteenDivisors.lean:53:0: 'ErdosStraus.ScaleThirteenDivisors.thirteen_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ScaleThirteenDivisors.lean:159:0: 'ErdosStraus.ScaleThirteenDivisors.thirteen_count_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4005/4106] Replayed ErdosStraus.GapSupportedScales
+info: ErdosStraus/GapSupportedScales.lean:42:0: 'ErdosStraus.GapSupportedScales.typeI_gap_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/GapSupportedScales.lean:43:0: 'ErdosStraus.GapSupportedScales.thirteen_at_three_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/GapSupportedScales.lean:108:0: 'ErdosStraus.GapSupportedScales.thirteen_two_iff_three_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4006/4106] Replayed ErdosStraus.ScaledPrimeRunWitness
+info: ErdosStraus/ScaledPrimeRunWitness.lean:130:0: 'ErdosStraus.ScaledPrimeRunWitness.strict_of_typeII' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ScaledPrimeRunWitness.lean:131:0: 'ErdosStraus.ScaledPrimeRunWitness.StrictFirst.egyptian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ScaledPrimeRunWitness.lean:132:0: 'ErdosStraus.ScaledPrimeRunWitness.StrictFirst.scale_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ScaledPrimeRunWitness.lean:133:0: 'ErdosStraus.ScaledPrimeRunWitness.scaled_typeII_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ScaledPrimeRunWitness.lean:134:0: 'ErdosStraus.ScaledPrimeRunWitness.many_scaled_of_typeII' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ScaledPrimeRunWitness.lean:135:0: 'ErdosStraus.ScaledPrimeRunWitness.scaled_first_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ScaledPrimeRunWitness.lean:136:0: 'ErdosStraus.ScaledPrimeRunWitness.scaled_first_prime_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ScaledPrimeRunWitness.lean:137:0: 'ErdosStraus.ScaledPrimeRunWitness.position_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4007/4106] Replayed ErdosStraus.PrimeRunScaleContrast
+info: ErdosStraus/PrimeRunScaleContrast.lean:74:0: 'ErdosStraus.PrimeRunScaleContrast.scale_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeRunScaleContrast.lean:75:0: 'ErdosStraus.PrimeRunScaleContrast.prime_runs_and_multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4008/4106] Replayed ErdosStraus.ManyNearFirstDenominators
+info: ErdosStraus/ManyNearFirstDenominators.lean:157:0: 'ErdosStraus.ManyNearFirstDenominators.common_prime_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ManyNearFirstDenominators.lean:158:0: 'ErdosStraus.ManyNearFirstDenominators.many_near_firsts_in_progression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/ManyNearFirstDenominators.lean:159:0: 'ErdosStraus.ManyNearFirstDenominators.handoff_in_progressions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4009/4106] Replayed ErdosStraus.PrimeMultiplierFrontier
+info: ErdosStraus/PrimeMultiplierFrontier.lean:167:0: 'ErdosStraus.PrimeMultiplierFrontier.coprime_gap_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierFrontier.lean:168:0: 'ErdosStraus.PrimeMultiplierFrontier.divisible_gap_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierFrontier.lean:169:0: 'ErdosStraus.PrimeMultiplierFrontier.atMultiplier_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierFrontier.lean:170:0: 'ErdosStraus.PrimeMultiplierFrontier.identity_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierFrontier.lean:171:0: 'ErdosStraus.PrimeMultiplierFrontier.atMultiplier_of_divisor_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimeMultiplierFrontier.lean:172:0: 'ErdosStraus.PrimeMultiplierFrontier.atMultiplier_egyptian' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4010/4106] Replayed ErdosStraus.PrimeMultiplierComplete
+info: ErdosStraus/PrimeMultiplierComplete.lean:47:0: 'ErdosStraus.PrimeMultiplierComplete.denominator_divisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierComplete.lean:48:0: 'ErdosStraus.PrimeMultiplierComplete.egyptian_iff_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4011/4106] Replayed ErdosStraus.PrimeMultiplierTriangle
+info: ErdosStraus/PrimeMultiplierTriangle.lean:103:0: 'ErdosStraus.PrimeMultiplierFrontier.triangle_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierTriangle.lean:104:0: 'ErdosStraus.PrimeMultiplierFrontier.simultaneous_exact_minima' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4012/4106] Replayed ErdosStraus.PrimeMultiplierLaw
+info: ErdosStraus/PrimeMultiplierLaw.lean:112:0: 'ErdosStraus.PrimeMultiplierLaw.prefix_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierLaw.lean:113:0: 'ErdosStraus.PrimeMultiplierLaw.fixed_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4013/4106] Replayed ErdosStraus.PrimeMultiplierAtoms
+info: ErdosStraus/PrimeMultiplierAtoms.lean:91:0: 'ErdosStraus.PrimeMultiplierAtoms.prime_reduction_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierAtoms.lean:92:0: 'ErdosStraus.PrimeMultiplierAtoms.first_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierAtoms.lean:93:0: 'ErdosStraus.PrimeMultiplierAtoms.atom_of_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierAtoms.lean:94:0: 'ErdosStraus.PrimeMultiplierAtoms.prime_edge_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4014/4106] Replayed ErdosStraus.PrimeMultiplierSieve
+info: ErdosStraus/PrimeMultiplierSieve.lean:110:0: 'ErdosStraus.PrimeMultiplierSieve.tail_le_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierSieve.lean:111:0: 'ErdosStraus.PrimeMultiplierSieve.simultaneous_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4016/4106] Replayed ErdosStraus.PrimeMultiplierTail
+info: ErdosStraus/PrimeMultiplierTail.lean:157:0: 'ErdosStraus.PrimeMultiplierTail.faster_than_log_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierTail.lean:158:0: 'ErdosStraus.PrimeMultiplierTail.tail_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4017/4106] Replayed ErdosStraus.PrimeMultiplierComposite
+warning: ErdosStraus/PrimeMultiplierComposite.lean:10:54: unused variable `hq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: ErdosStraus/PrimeMultiplierComposite.lean:122:0: 'ErdosStraus.PrimeMultiplierFrontier.composite_progression_with_individual_minima' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimeMultiplierComposite.lean:123:0: 'ErdosStraus.PrimeMultiplierFrontier.composite_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierComposite.lean:149:0: 'ErdosStraus.PrimeMultiplierFrontier.unbounded_composite_progressions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4018/4106] Replayed ErdosStraus.PrimeMultiplierCompositeAtoms
+info: ErdosStraus/PrimeMultiplierCompositeAtoms.lean:43:0: 'ErdosStraus.PrimeMultiplierCompositeAtoms.atom_of_eventual_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimeMultiplierCompositeAtoms.lean:44:0: 'ErdosStraus.PrimeMultiplierCompositeAtoms.unbounded_composite_atoms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4019/4106] Replayed ErdosStraus.PrimeMultiplierResidual
+info: ErdosStraus/PrimeMultiplierResidual.lean:312:0: 'ErdosStraus.PrimeMultiplierResidual.separation_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierResidual.lean:313:0: 'ErdosStraus.PrimeMultiplierResidual.least_gap_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierResidual.lean:314:0: 'ErdosStraus.PrimeMultiplierResidual.minimum_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierResidual.lean:315:0: 'ErdosStraus.PrimeMultiplierResidual.universal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierResidual.lean:316:0: 'ErdosStraus.PrimeMultiplierResidual.least_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierResidual.lean:317:0: 'ErdosStraus.PrimeMultiplierResidual.universal_iff_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4020/4106] Replayed ErdosStraus.PrimeMultiplierRigidity
+info: ErdosStraus/PrimeMultiplierRigidity.lean:112:0: 'ErdosStraus.PrimeMultiplierFrontier.rigid_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierRigidity.lean:113:0: 'ErdosStraus.PrimeMultiplierFrontier.rigid_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4021/4106] Replayed ErdosStraus.PrimeMultiplierSquare
+info: ErdosStraus/PrimeMultiplierSquare.lean:56:0: 'ErdosStraus.PrimeMultiplierFrontier.jacobi_of_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierSquare.lean:57:0: 'ErdosStraus.PrimeMultiplierFrontier.square_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4022/4106] Replayed ErdosStraus.PrimeMultiplierSquareClass
+info: ErdosStraus/PrimeMultiplierSquareClass.lean:65:0: 'ErdosStraus.PrimeMultiplierFrontier.lift_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierSquareClass.lean:66:0: 'ErdosStraus.PrimeMultiplierFrontier.square_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4023/4106] Replayed ErdosStraus.PrimeMultiplierCollision
+info: ErdosStraus/PrimeMultiplierCollision.lean:154:0: 'ErdosStraus.PrimeMultiplierFrontier.collision_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierCollision.lean:155:0: 'ErdosStraus.PrimeMultiplierFrontier.collision_congruence' depends on axioms: [propext]
+info: ErdosStraus/PrimeMultiplierCollision.lean:156:0: 'ErdosStraus.PrimeMultiplierFrontier.collision_q_unique' depends on axioms: [propext]
+info: ErdosStraus/PrimeMultiplierCollision.lean:157:0: 'ErdosStraus.PrimeMultiplierFrontier.collision_of_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierCollision.lean:158:0: 'ErdosStraus.PrimeMultiplierFrontier.collision_of_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4024/4106] Replayed ErdosStraus.PrimePositionOppositeBias
+info: ErdosStraus/PrimePositionOppositeBias.lean:147:0: 'ErdosStraus.PrimePositionOppositeBias.bias_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionOppositeBias.lean:148:0: 'ErdosStraus.PrimePositionOppositeBias.opposite_prime_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionOppositeBias.lean:149:0: 'ErdosStraus.PrimePositionOppositeBias.opposite_eighth' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4025/4106] Replayed ErdosStraus.PrimePositionBiasTransfer
+info: ErdosStraus/PrimePositionBiasTransfer.lean:160:0: 'ErdosStraus.PrimePositionBiasTransfer.bias_product_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionBiasTransfer.lean:161:0: 'ErdosStraus.PrimePositionBiasTransfer.weight_split_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionBiasTransfer.lean:162:0: 'ErdosStraus.PrimePositionBiasTransfer.weight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionBiasTransfer.lean:163:0: 'ErdosStraus.PrimePositionBiasTransfer.nonzero_density_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionBiasTransfer.lean:164:0: 'ErdosStraus.PrimePositionBiasTransfer.transfer_density_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionBiasTransfer.lean:165:0: 'ErdosStraus.PrimePositionBiasTransfer.split_prime_density_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4026/4106] Replayed ErdosStraus.PrimePositionBiasCylinder
+info: ErdosStraus/PrimePositionBiasCylinder.lean:274:0: 'ErdosStraus.PrimePositionBiasCylinder.cylinder_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionBiasCylinder.lean:275:0: 'ErdosStraus.PrimePositionBiasCylinder.ratio_cell_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionBiasCylinder.lean:276:0: 'ErdosStraus.PrimePositionBiasCylinder.peak_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4027/4106] Replayed ErdosStraus.PrimePositionBiasGrowth
+info: ErdosStraus/PrimePositionBiasGrowth.lean:129:0: 'ErdosStraus.PrimePositionBiasGrowth.few_small_factor_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionBiasGrowth.lean:130:0: 'ErdosStraus.PrimePositionBiasGrowth.factor_part_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionBiasGrowth.lean:131:0: 'ErdosStraus.PrimePositionBiasGrowth.growing_opposite_eighth' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4028/4106] Replayed ErdosStraus.PrimePositionBiasBalance
+warning: ErdosStraus/PrimePositionBiasBalance.lean:161:10: This simp argument is unused:
+  and_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [̵E̵,̵a̵n̵d̵_̵a̵s̵s̵o̵c̵,̵a̵n̵d̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵a̵n̵d̵_̵c̵o̵m̵m̵]̵[̲E̲,̲ ̲a̲n̲d̲_̲l̲e̲f̲t̲_̲c̲o̲m̲m̲,̲ ̲a̲n̲d̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ErdosStraus/PrimePositionBiasBalance.lean:161:20: This simp argument is unused:
+  and_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵E̵,̵a̵n̵d̵_̵a̵s̵s̵o̵c̵,̵a̵n̵d̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵a̵n̵d̵_̵c̵o̵m̵m̵]̵[̲E̲,̲ ̲a̲n̲d̲_̲a̲s̲s̲o̲c̲,̲ ̲a̲n̲d̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: ErdosStraus/PrimePositionBiasBalance.lean:183:0: 'ErdosStraus.PrimePositionBiasBalance.weighted_count_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionBiasBalance.lean:184:0: 'ErdosStraus.PrimePositionBiasBalance.relative_discrepancy_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionBiasBalance.lean:185:0: 'ErdosStraus.PrimePositionBiasBalance.discrepancy_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionBiasBalance.lean:186:0: 'ErdosStraus.PrimePositionBiasBalance.prime_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionBiasBalance.lean:187:0: 'ErdosStraus.PrimePositionBiasBalance.balanced_opposite_eighth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4029/4106] Replayed ErdosStraus.PrimePositionRatioBase
+info: ErdosStraus/PrimePositionRatioBase.lean:75:0: 'ErdosStraus.PrimePositionRatioBase.base_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRatioBase.lean:76:0: 'ErdosStraus.PrimePositionRatioBase.split_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRatioBase.lean:77:0: 'ErdosStraus.PrimePositionRatioBase.gap_coprime_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRatioBase.lean:78:0: 'ErdosStraus.PrimePositionRatioBase.ratio_index_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRatioBase.lean:79:0: 'ErdosStraus.PrimePositionRatioBase.exact_at_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4030/4106] Replayed ErdosStraus.PrimePositionRatioLaw
+warning: ErdosStraus/PrimePositionRatioLaw.lean:60:42: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ErdosStraus/PrimePositionRatioLaw.lean:60:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ErdosStraus/PrimePositionRatioLaw.lean:60:42: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: ErdosStraus/PrimePositionRatioLaw.lean:62:0: 'ErdosStraus.PrimePositionRatioLaw.ratio_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRatioLaw.lean:63:0: 'ErdosStraus.PrimePositionRatioLaw.ratio_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRatioLaw.lean:64:0: 'ErdosStraus.PrimePositionRatioLaw.eligible_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRatioLaw.lean:65:0: 'ErdosStraus.PrimePositionRatioLaw.conditional_ratio_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4031/4106] Replayed ErdosStraus.PrimePositionTwoShiftValuations
+info: ErdosStraus/PrimePositionTwoShiftValuations.lean:115:0: 'ErdosStraus.PrimePositionTwoShiftValuations.joint_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4033/4106] Replayed ErdosStraus.PrimePositionSevenGapOrbit
+info: ErdosStraus/PrimePositionSevenGapOrbit.lean:83:0: 'ErdosStraus.PrimePositionSevenGapOrbit.offset_eq' depends on axioms: [propext, Quot.sound]
+info: ErdosStraus/PrimePositionSevenGapOrbit.lean:84:0: 'ErdosStraus.PrimePositionSevenGapOrbit.gap_eq' depends on axioms: [propext, Quot.sound]
+info: ErdosStraus/PrimePositionSevenGapOrbit.lean:85:0: 'ErdosStraus.PrimePositionSevenGapOrbit.offset_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionSevenGapOrbit.lean:86:0: 'ErdosStraus.PrimePositionSevenGapOrbit.block_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4036/4106] Replayed ErdosStraus.PrimePositionFlatGeometric
+info: ErdosStraus/PrimePositionFlatGeometric.lean:61:0: 'ErdosStraus.PrimePositionFlatGeometric.sum_exp_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4037/4106] Replayed ErdosStraus.PrimePositionNineGCDDensity
+info: ErdosStraus/PrimePositionNineGCDDensity.lean:40:0: 'ErdosStraus.PrimePositionNineGCDDensity.gcd_iff_of_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionNineGCDDensity.lean:41:0: 'ErdosStraus.PrimePositionNineGCDDensity.positive_gcd_quarter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionNineGCDDensity.lean:42:0: 'ErdosStraus.PrimePositionNineGCDDensity.positive_gcd_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4038/4106] Replayed ErdosStraus.PrimePositionElevenMirror
+info: ErdosStraus/PrimePositionElevenMirror.lean:84:0: 'ErdosStraus.PrimePositionElevenMirror.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionElevenMirror.lean:85:0: 'ErdosStraus.PrimePositionElevenMirror.witness_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionElevenMirror.lean:86:0: 'ErdosStraus.PrimePositionElevenMirror.witness_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4039/4106] Replayed ErdosStraus.PrimePositionThirdBounds
+info: ErdosStraus/PrimePositionThirdBounds.lean:132:0: 'ErdosStraus.PrimePositionThirdBounds.selected_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionThirdBounds.lean:133:0: 'ErdosStraus.PrimePositionThirdBounds.eventual_outcomes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionThirdBounds.lean:134:0: 'ErdosStraus.PrimePositionThirdBounds.third_share_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionThirdBounds.lean:135:0: 'ErdosStraus.PrimePositionThirdBounds.many_eventual_outcomes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4040/4106] Replayed ErdosStraus.PrimePositionStabilizer
+info: ErdosStraus/PrimePositionStabilizer.lean:88:0: 'ErdosStraus.PrimePositionStabilizer.card_dvd_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionStabilizer.lean:89:0: 'ErdosStraus.PrimePositionStabilizer.card_periods_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionStabilizer.lean:90:0: 'ErdosStraus.PrimePositionStabilizer.card_periods_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionStabilizer.lean:91:0: 'ErdosStraus.PrimePositionStabilizer.trivial_of_two_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4041/4106] Replayed ErdosStraus.Modules.PositionLaws
+info: ErdosStraus/Modules/PositionLaws.lean:38:0: 'ErdosStraus.PrimePositionCubicClassification.classified_of_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4042/4106] Replayed ErdosStraus.PrimePositionRunSparsity
+info: ErdosStraus/PrimePositionRunSparsity.lean:96:0: 'ErdosStraus.PrimePositionRunSparsity.growing_run_density_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4043/4106] Replayed ErdosStraus.PrimePositionRareRuns
+info: ErdosStraus/PrimePositionRareRuns.lean:32:0: 'ErdosStraus.PrimePositionRareRuns.rare_and_abundant' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4044/4106] Replayed ErdosStraus.ExplicitRunLeastPrime
+info: ErdosStraus/ExplicitRunLeastPrime.lean:48:0: 'ErdosStraus.ExplicitRunTransfer.least_prime_of_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4045/4106] Replayed ErdosStraus.PrimePositionQuantitativeCRT
+info: ErdosStraus/PrimePositionQuantitativeCRT.lean:209:0: 'ErdosStraus.PrimePositionQuantitativeCRT.quantitative_positive_runs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4046/4106] Replayed ErdosStraus.PowerRunControl
+info: ErdosStraus/PowerRunControl.lean:38:0: 'ErdosStraus.ExplicitRunTransfer.controlled_of_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4047/4106] Replayed ErdosStraus.QuantitativeRunTransfer
+info: ErdosStraus/QuantitativeRunTransfer.lean:72:0: 'ErdosStraus.ExplicitRunTransfer.interval_product_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4048/4106] Replayed ErdosStraus.ExplicitRunRates
+info: ErdosStraus/ExplicitRunRates.lean:108:0: 'ErdosStraus.ExplicitRunTransfer.positive_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ExplicitRunRates.lean:109:0: 'ErdosStraus.ExplicitRunTransfer.rich_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4049/4106] Replayed ErdosStraus.BalancedRunRate
+info: ErdosStraus/BalancedRunRate.lean:41:0: 'ErdosStraus.ExplicitRunTransfer.balanced_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4050/4106] Replayed ErdosStraus.ExplicitRunWeightedIntervals
+info: ErdosStraus/ExplicitRunWeightedIntervals.lean:114:0: 'ErdosStraus.ExplicitRunTransfer.intervalTheta_le_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ExplicitRunWeightedIntervals.lean:115:0: 'ErdosStraus.ExplicitRunTransfer.uniformPrimeIntervals_of_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4051/4106] Replayed ErdosStraus.ExplicitRunIntervalResults
+info: ErdosStraus/ExplicitRunIntervalResults.lean:47:0: 'ErdosStraus.ExplicitRunTransfer.controlled_of_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ExplicitRunIntervalResults.lean:48:0: 'ErdosStraus.ExplicitRunTransfer.positive_window_of_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ExplicitRunIntervalResults.lean:49:0: 'ErdosStraus.ExplicitRunTransfer.rich_window_of_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/ExplicitRunIntervalResults.lean:50:0: 'ErdosStraus.ExplicitRunTransfer.balanced_window_of_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4052/4106] Replayed ErdosStraus.Modules.Runs
+info: ErdosStraus/Modules/Runs.lean:29:0: 'ErdosStraus.ExplicitRunTransfer.markers_for_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Runs.lean:30:0: 'ErdosStraus.ExplicitRunTransfer.window_ge_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Runs.lean:31:0: 'ErdosStraus.PrimePositionRareRuns.rare_and_abundant' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4053/4106] Replayed ErdosStraus.Modules.Scaling
+info: ErdosStraus/Modules/Scaling.lean:27:0: 'ErdosStraus.PrimePositionScaleCounts.isTypeI_scale_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Scaling.lean:28:0: 'ErdosStraus.PrimePositionScaleCounts.typeIScaleEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Scaling.lean:29:0: 'ErdosStraus.PrimePositionScaleCounts.typeIIScaleEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/Scaling.lean:30:0: 'ErdosStraus.ScaledPrimeRunWitness.ManyStrictFirst.strictFirst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/Scaling.lean:31:0: 'ErdosStraus.ScaledPrimeRunWitness.scaled_position_identity' depends on axioms: [propext, Quot.sound]
+ℹ [4054/4106] Replayed ErdosStraus.PrimeMultiplierDistribution
+info: ErdosStraus/PrimeMultiplierDistribution.lean:65:0: 'ErdosStraus.PrimeMultiplierDistribution.total_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierDistribution.lean:66:0: 'ErdosStraus.PrimeMultiplierDistribution.diverging_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4055/4106] Replayed ErdosStraus.PrimeMultiplierCost
+info: ErdosStraus/PrimeMultiplierCost.lean:78:0: 'ErdosStraus.PrimeMultiplierFrontier.log_triangle_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierCost.lean:79:0: 'ErdosStraus.PrimeMultiplierFrontier.triangle_prime_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierCost.lean:80:0: 'ErdosStraus.PrimeMultiplierFrontier.logarithmic_prime_frontier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4056/4106] Replayed ErdosStraus.PrimeMultiplierSupport
+info: ErdosStraus/PrimeMultiplierSupport.lean:138:0: 'ErdosStraus.PrimeMultiplierFrontier.JointMinimum.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierSupport.lean:139:0: 'ErdosStraus.PrimeMultiplierFrontier.Isolated.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierSupport.lean:140:0: 'ErdosStraus.PrimeMultiplierFrontier.cofactor_minima' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4057/4106] Replayed ErdosStraus.PrimeMultiplierResidues
+info: ErdosStraus/PrimeMultiplierResidues.lean:183:0: 'ErdosStraus.PrimeMultiplierFrontier.isolated_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierResidues.lean:184:0: 'ErdosStraus.PrimeMultiplierFrontier.periodic_filter_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierResidues.lean:185:0: 'ErdosStraus.PrimeMultiplierFrontier.isolated_residue_progression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimeMultiplierResidues.lean:186:0: 'ErdosStraus.PrimeMultiplierFrontier.positive_atoms_every_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4058/4106] Replayed ErdosStraus.PrimeMultiplierBarrier
+info: ErdosStraus/PrimeMultiplierBarrier.lean:59:0: 'ErdosStraus.PrimeMultiplierResidual.bounded_cofactor_barrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimeMultiplierBarrier.lean:87:0: 'ErdosStraus.PrimeMultiplierResidual.universal_iff_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4059/4106] Replayed ErdosStraus.PrimeMultiplierSquareSupport
+info: ErdosStraus/PrimeMultiplierSquareSupport.lean:196:0: 'ErdosStraus.PrimeMultiplierFrontier.isolated_in_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierSquareSupport.lean:197:0: 'ErdosStraus.PrimeMultiplierFrontier.all_square_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4060/4106] Replayed ErdosStraus.PrimeMultiplierSixClasses
+info: ErdosStraus/PrimeMultiplierSixClasses.lean:70:0: 'ErdosStraus.PrimeMultiplierResidual.isolated_all_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimeMultiplierSixClasses.lean:71:0: 'ErdosStraus.PrimeMultiplierResidual.joint_filter_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4061/4106] Replayed ErdosStraus.Modules.PrimeMultipliers
+info: ErdosStraus/Modules/PrimeMultipliers.lean:66:0: 'ErdosStraus.PrimeMultiplierComplete.egyptian_iff_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeMultipliers.lean:67:0: 'ErdosStraus.PrimeMultiplierFrontier.periodic_filter_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeMultipliers.lean:68:0: 'ErdosStraus.PrimeMultiplierResidual.bounded_cofactor_barrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/PrimeMultipliers.lean:69:0: 'ErdosStraus.PrimeMultiplierResidual.isolated_all_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeMultipliers.lean:70:0: 'ErdosStraus.PrimeMultiplierResidual.joint_filter_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeMultipliers.lean:71:0: 'ErdosStraus.PrimeMultiplierResidual.universal_iff_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/PrimeMultipliers.lean:72:0: 'ErdosStraus.PrimeMultiplierFrontier.collision_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4062/4106] Replayed ErdosStraus.PrimePositionDyadicWeight
+info: ErdosStraus/PrimePositionDyadicWeight.lean:142:0: 'ErdosStraus.PrimePositionDyadicWeight.prime_weight_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionDyadicWeight.lean:143:0: 'ErdosStraus.PrimePositionDyadicWeight.ratio_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionDyadicWeight.lean:144:0: 'ErdosStraus.PrimePositionDyadicWeight.conditional_geometric_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [4063/4106] Replayed ErdosStraus.PrimePositionGapThreeRatio
+warning: ErdosStraus/PrimePositionGapThreeRatio.lean:29:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ErdosStraus/PrimePositionGapThreeRatio.lean:39:0: 'ErdosStraus.PrimePositionGapThreeRatio.gap_three_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionGapThreeRatio.lean:40:0: 'ErdosStraus.PrimePositionGapThreeRatio.gap_three_ratio_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4064/4106] Replayed ErdosStraus.PrimePositionRatioPairs
+warning: ErdosStraus/PrimePositionRatioPairs.lean:52:46: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ErdosStraus/PrimePositionRatioPairs.lean:52:46: 'split <;> omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: ErdosStraus/PrimePositionRatioPairs.lean:55:0: 'ErdosStraus.PrimePositionRatioPairs.joint_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRatioPairs.lean:56:0: 'ErdosStraus.PrimePositionRatioPairs.seven_both_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRatioPairs.lean:57:0: 'ErdosStraus.PrimePositionRatioPairs.seven_two_deeper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4065/4106] Replayed ErdosStraus.PrimePositionRatioHistogram
+info: ErdosStraus/PrimePositionRatioHistogram.lean:174:0: 'ErdosStraus.PrimePositionRatioHistogram.ratio_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRatioHistogram.lean:175:0: 'ErdosStraus.PrimePositionRatioHistogram.bad_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRatioHistogram.lean:176:0: 'ErdosStraus.PrimePositionRatioHistogram.histogram_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRatioHistogram.lean:177:0: 'ErdosStraus.PrimePositionRatioHistogram.growing_histogram' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4066/4106] Replayed ErdosStraus.PrimePositionGapPatterns
+info: ErdosStraus/PrimePositionGapPatterns.lean:62:0: 'ErdosStraus.PrimePositionGapPatterns.pinned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionGapPatterns.lean:63:0: 'ErdosStraus.PrimePositionGapPatterns.pattern_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4067/4106] Replayed ErdosStraus.PrimePositionGapPhases
+info: ErdosStraus/PrimePositionGapPhases.lean:78:0: 'ErdosStraus.PrimePositionGapPhases.phase_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionGapPhases.lean:79:0: 'ErdosStraus.PrimePositionGapPhases.conditional_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionGapPhases.lean:80:0: 'ErdosStraus.PrimePositionGapPhases.conditional_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4068/4106] Replayed ErdosStraus.PrimePositionBiasProgression
+info: ErdosStraus/PrimePositionBiasProgression.lean:199:0: 'ErdosStraus.PrimePositionBiasProgression.tower_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionBiasProgression.lean:200:0: 'ErdosStraus.PrimePositionBiasProgression.bias_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionBiasProgression.lean:201:0: 'ErdosStraus.PrimePositionBiasProgression.tower_density_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionBiasProgression.lean:202:0: 'ErdosStraus.PrimePositionBiasProgression.gap_three_tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionBiasProgression.lean:203:0: 'ErdosStraus.PrimePositionBiasProgression.higher_difference_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionBiasProgression.lean:204:0: 'ErdosStraus.PrimePositionBiasProgression.degree_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4069/4106] Replayed ErdosStraus.PrimePositionPerfectPowerRows
+warning: ErdosStraus/PrimePositionPerfectPowerRows.lean:178:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ErdosStraus/PrimePositionPerfectPowerRows.lean:181:0: 'ErdosStraus.PrimePositionPerfectPowerRows.shape_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionPerfectPowerRows.lean:182:0: 'ErdosStraus.PrimePositionPerfectPowerRows.gap_three_realization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionPerfectPowerRows.lean:183:0: 'ErdosStraus.PrimePositionPerfectPowerRows.power_rows_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionPerfectPowerRows.lean:184:0: 'ErdosStraus.PrimePositionPerfectPowerRows.power_rows_exact_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [4070/4106] Replayed ErdosStraus.PrimePositionPerfectPowerCounts
+warning: ErdosStraus/PrimePositionPerfectPowerCounts.lean:74:2: 'push_cast at wz' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: ErdosStraus/PrimePositionPerfectPowerCounts.lean:134:0: 'ErdosStraus.PrimePositionPerfectPowerCounts.gap_three_count_iff_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionPerfectPowerCounts.lean:135:0: 'ErdosStraus.PrimePositionPerfectPowerCounts.count_density_of_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionPerfectPowerCounts.lean:136:0: 'ErdosStraus.PrimePositionPerfectPowerCounts.powerRows_of_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionPerfectPowerCounts.lean:137:0: 'ErdosStraus.PrimePositionPerfectPowerCounts.gap_three_count_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionPerfectPowerCounts.lean:138:0: 'ErdosStraus.PrimePositionPerfectPowerCounts.count_rows_exact_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4071/4106] Replayed ErdosStraus.Modules.Discrepancies
+info: ErdosStraus/Modules/Discrepancies.lean:26:0: 'ErdosStraus.PrimePositionPerfectPowerCounts.count_rows_exact_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/Discrepancies.lean:27:0: 'ErdosStraus.PrimePositionGapPhases.phase_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4072/4106] Replayed ErdosStraus.PrimePositionRowSamples
+info: ErdosStraus/PrimePositionRowSamples.lean:64:0: 'ErdosStraus.PrimePositionRowSamples.class_four' depends on axioms: [propext]
+info: ErdosStraus/PrimePositionRowSamples.lean:65:0: 'ErdosStraus.PrimePositionRowSamples.observed_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4073/4106] Replayed ErdosStraus.PrimePositionRowRigidity
+info: ErdosStraus/PrimePositionRowRigidity.lean:94:0: 'ErdosStraus.PrimePositionRowRigidity.eval_of_calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRowRigidity.lean:95:0: 'ErdosStraus.PrimePositionRowRigidity.eval_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRowRigidity.lean:96:0: 'ErdosStraus.PrimePositionRowRigidity.two_sample_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4074/4106] Replayed ErdosStraus.PrimePositionRowSpectrum
+info: ErdosStraus/PrimePositionRowSpectrum.lean:150:0: 'ErdosStraus.PrimePositionRowSpectrum.readouts_iff_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRowSpectrum.lean:151:0: 'ErdosStraus.PrimePositionRowSpectrum.all_readouts_of_initial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionRowSpectrum.lean:152:0: 'ErdosStraus.PrimePositionRowSpectrum.readout_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRowSpectrum.lean:153:0: 'ErdosStraus.PrimePositionRowSpectrum.roots_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4075/4106] Replayed ErdosStraus.PrimePositionLabelRecovery
+info: ErdosStraus/PrimePositionLabelRecovery.lean:295:0: 'ErdosStraus.PrimePositionLabelRecovery.equal_root_tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionLabelRecovery.lean:296:0: 'ErdosStraus.PrimePositionLabelRecovery.recover_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionLabelRecovery.lean:297:0: 'ErdosStraus.PrimePositionLabelRecovery.label_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionLabelRecovery.lean:298:0: 'ErdosStraus.PrimePositionLabelRecovery.universally_identifiable_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionLabelRecovery.lean:299:0: 'ErdosStraus.PrimePositionLabelRecovery.all_positions_collision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionLabelRecovery.lean:300:0: 'ErdosStraus.PrimePositionLabelRecovery.positive_density_collision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionLabelRecovery.lean:301:0: 'ErdosStraus.PrimePositionLabelRecovery.readouts_recover_labels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionLabelRecovery.lean:302:0: 'ErdosStraus.PrimePositionLabelRecovery.readouts_identifiable_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionLabelRecovery.lean:303:0: 'ErdosStraus.PrimePositionLabelRecovery.sorted_pair_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionLabelRecovery.lean:304:0: 'ErdosStraus.PrimePositionLabelRecovery.sorted_pair_mass_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionLabelRecovery.lean:305:0: 'ErdosStraus.PrimePositionLabelRecovery.seven_thirteen_sorted_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4076/4106] Replayed ErdosStraus.PrimePositionUniformSlopes
+info: ErdosStraus/PrimePositionUniformSlopes.lean:121:0: 'ErdosStraus.PrimePositionUniformSlopes.earlier_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionUniformSlopes.lean:122:0: 'ErdosStraus.PrimePositionUniformSlopes.earlier_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionUniformSlopes.lean:123:0: 'ErdosStraus.PrimePositionUniformSlopes.readout_of_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionUniformSlopes.lean:124:0: 'ErdosStraus.PrimePositionUniformSlopes.two_readouts_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4077/4106] Replayed ErdosStraus.PrimePositionObservedSpectrum
+info: ErdosStraus/PrimePositionObservedSpectrum.lean:201:0: 'ErdosStraus.PrimePositionObservedSpectrum.gap_three_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionObservedSpectrum.lean:202:0: 'ErdosStraus.PrimePositionObservedSpectrum.row_exception_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionObservedSpectrum.lean:203:0: 'ErdosStraus.PrimePositionObservedSpectrum.observed_eq_readout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionObservedSpectrum.lean:204:0: 'ErdosStraus.PrimePositionObservedSpectrum.roots_of_observations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionObservedSpectrum.lean:205:0: 'ErdosStraus.PrimePositionObservedSpectrum.observations_iff_spectrum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionObservedSpectrum.lean:206:0: 'ErdosStraus.PrimePositionObservedSpectrum.observations_iff_labels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionObservedSpectrum.lean:207:0: 'ErdosStraus.PrimePositionObservedSpectrum.two_observations_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionObservedSpectrum.lean:208:0: 'ErdosStraus.PrimePositionObservedSpectrum.positive_density_observed_collision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionObservedSpectrum.lean:209:0: 'ErdosStraus.PrimePositionObservedSpectrum.prime_rows_identifiable_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4078/4106] Replayed ErdosStraus.PrimePositionRowInverse
+info: ErdosStraus/PrimePositionRowInverse.lean:51:0: 'ErdosStraus.PrimePositionRowInverse.samples_iff_aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRowInverse.lean:52:0: 'ErdosStraus.PrimePositionRowInverse.aligned_iff_power_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRowInverse.lean:53:0: 'ErdosStraus.PrimePositionRowInverse.gap_three_samples_iff_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionRowInverse.lean:54:0: 'ErdosStraus.PrimePositionRowInverse.gap_three_counts_iff_aligned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [4079/4106] Replayed ErdosStraus.PrimePositionInverseDensity
+warning: ErdosStraus/PrimePositionInverseDensity.lean:59:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ErdosStraus/PrimePositionInverseDensity.lean:99:0: 'ErdosStraus.PrimePositionInverseDensity.aligned_iff_cylinder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionInverseDensity.lean:100:0: 'ErdosStraus.PrimePositionInverseDensity.cylinder_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionInverseDensity.lean:101:0: 'ErdosStraus.PrimePositionInverseDensity.aligned_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionInverseDensity.lean:102:0: 'ErdosStraus.PrimePositionInverseDensity.sample_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionInverseDensity.lean:103:0: 'ErdosStraus.PrimePositionInverseDensity.count_row_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4080/4106] Replayed ErdosStraus.PrimePositionCountRigidity
+info: ErdosStraus/PrimePositionCountRigidity.lean:246:0: 'ErdosStraus.PrimePositionCountRigidity.inert_part_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionCountRigidity.lean:247:0: 'ErdosStraus.PrimePositionCountRigidity.residue_of_no_inert' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionCountRigidity.lean:248:0: 'ErdosStraus.PrimePositionCountRigidity.proportional_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionCountRigidity.lean:249:0: 'ErdosStraus.PrimePositionCountRigidity.gap_three_proportional_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionCountRigidity.lean:250:0: 'ErdosStraus.PrimePositionCountRigidity.proportional_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionCountRigidity.lean:251:0: 'ErdosStraus.PrimePositionCountRigidity.proportional_density_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionCountRigidity.lean:252:0: 'ErdosStraus.PrimePositionCountRigidity.nonproportional_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4081/4106] Replayed ErdosStraus.PrimePositionAllRowDensity
+info: ErdosStraus/PrimePositionAllRowDensity.lean:137:0: 'ErdosStraus.PrimePositionAllRowDensity.no_gap_three_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionAllRowDensity.lean:138:0: 'ErdosStraus.PrimePositionAllRowDensity.gap_three_rows_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionAllRowDensity.lean:139:0: 'ErdosStraus.PrimePositionAllRowDensity.gap_three_samples_det_iff_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionAllRowDensity.lean:140:0: 'ErdosStraus.PrimePositionAllRowDensity.nonsplit_rows_density_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionAllRowDensity.lean:141:0: 'ErdosStraus.PrimePositionAllRowDensity.count_row_density_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4082/4106] Replayed ErdosStraus.PrimePositionSampleSharpness
+info: ErdosStraus/PrimePositionSampleSharpness.lean:105:0: 'ErdosStraus.PrimePositionSampleSharpness.first_ratio_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionSampleSharpness.lean:106:0: 'ErdosStraus.PrimePositionSampleSharpness.misleading_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4083/4106] Replayed ErdosStraus.PrimePositionUniformProfiles
+info: ErdosStraus/PrimePositionUniformProfiles.lean:152:0: 'ErdosStraus.PrimePositionUniformProfiles.uniform_iff_odd_multiple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionUniformProfiles.lean:153:0: 'ErdosStraus.PrimePositionUniformProfiles.attainable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionUniformProfiles.lean:154:0: 'ErdosStraus.PrimePositionUniformProfiles.different_tags' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionUniformProfiles.lean:155:0: 'ErdosStraus.PrimePositionUniformProfiles.exists_uniform_iff_tags' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionUniformProfiles.lean:156:0: 'ErdosStraus.PrimePositionUniformProfiles.cubic_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4084/4106] Replayed ErdosStraus.PrimePositionRayMass
+info: ErdosStraus/PrimePositionRayMass.lean:175:0: 'ErdosStraus.PrimePositionRayMass.ray_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRayMass.lean:176:0: 'ErdosStraus.PrimePositionRayMass.odd_ray_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4085/4106] Replayed ErdosStraus.PrimePositionObservedPowers
+info: ErdosStraus/PrimePositionObservedPowers.lean:92:0: 'ErdosStraus.PrimePositionObservedPowers.observations_iff_ray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionObservedPowers.lean:93:0: 'ErdosStraus.PrimePositionObservedPowers.some_power_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4086/4106] Replayed ErdosStraus.PrimePositionAnyPowerCounts
+info: ErdosStraus/PrimePositionAnyPowerCounts.lean:136:0: 'ErdosStraus.PrimePositionAnyPowerCounts.scales_iff_observed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionAnyPowerCounts.lean:137:0: 'ErdosStraus.PrimePositionAnyPowerCounts.power_counts_iff_observations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionAnyPowerCounts.lean:138:0: 'ErdosStraus.PrimePositionAnyPowerCounts.gap_three_power_counts_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionAnyPowerCounts.lean:139:0: 'ErdosStraus.PrimePositionAnyPowerCounts.power_count_rows_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4087/4106] Replayed ErdosStraus.PrimePositionBlindSlopeTest
+info: ErdosStraus/PrimePositionBlindSlopeTest.lean:221:0: 'ErdosStraus.PrimePositionBlindSlopeTest.predict_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionBlindSlopeTest.lean:222:0: 'ErdosStraus.PrimePositionBlindSlopeTest.gcd_of_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionBlindSlopeTest.lean:223:0: 'ErdosStraus.PrimePositionBlindSlopeTest.decode_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionBlindSlopeTest.lean:224:0: 'ErdosStraus.PrimePositionBlindSlopeTest.common_root_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionBlindSlopeTest.lean:225:0: 'ErdosStraus.PrimePositionBlindSlopeTest.blind_test_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionBlindSlopeTest.lean:226:0: 'ErdosStraus.PrimePositionBlindSlopeTest.blind_observations_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4088/4106] Replayed ErdosStraus.PrimePositionRowStability
+info: ErdosStraus/PrimePositionRowStability.lean:201:0: 'ErdosStraus.PrimePositionRowStability.product_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRowStability.lean:202:0: 'ErdosStraus.PrimePositionRowStability.readout_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRowStability.lean:203:0: 'ErdosStraus.PrimePositionRowStability.arithmetic_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRowStability.lean:204:0: 'ErdosStraus.PrimePositionRowStability.observed_error_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRowStability.lean:205:0: 'ErdosStraus.PrimePositionRowStability.error_count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRowStability.lean:206:0: 'ErdosStraus.PrimePositionRowStability.within_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionRowStability.lean:207:0: 'ErdosStraus.PrimePositionRowStability.optimal_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4089/4106] Replayed ErdosStraus.PrimePositionNearestMismatch
+info: ErdosStraus/PrimePositionNearestMismatch.lean:221:0: 'ErdosStraus.PrimePositionNearestMismatch.nearest_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionNearestMismatch.lean:222:0: 'ErdosStraus.PrimePositionNearestMismatch.nearest_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionNearestMismatch.lean:328:0: 'ErdosStraus.PrimePositionNearestMismatch.nearest_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionNearestMismatch.lean:413:0: 'ErdosStraus.PrimePositionNearestMismatch.global_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionNearestMismatch.lean:414:0: 'ErdosStraus.PrimePositionNearestMismatch.floor_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionNearestMismatch.lean:453:0: 'ErdosStraus.PrimePositionNearestMismatch.radius_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionNearestMismatch.lean:454:0: 'ErdosStraus.PrimePositionNearestMismatch.radius_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4090/4106] Replayed ErdosStraus.PrimePositionJointPowerGaps
+warning: ErdosStraus/PrimePositionJointPowerGaps.lean:496:57: This simp argument is unused:
+  Finsupp.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵a̵g̵M̵a̵s̵s̵,̵N̵a̵t̵.̵f̵a̵c̵t̵o̵r̵i̵z̵a̵t̵i̵o̵n̵_̵p̵o̵w̵,̵f̵a̵c̵t̵9̵1̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵F̵i̵n̵s̵u̵p̵p̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]̵[̲l̲a̲g̲M̲a̲s̲s̲,̲ ̲N̲a̲t̲.̲f̲a̲c̲t̲o̲r̲i̲z̲a̲t̲i̲o̲n̲_̲p̲o̲w̲,̲ ̲f̲a̲c̲t̲9̲1̲,̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ErdosStraus/PrimePositionJointPowerGaps.lean:512:10: This simp argument is unused:
+  Nat.coprime_add_mul_left_left
+
+Hint: Omit it from the simp argument list.
+  simp [̵N̵a̵t̵.̵c̵o̵p̵r̵i̵m̵e̵_̵a̵d̵d̵_̵m̵u̵l̵_̵l̵e̵f̵t̵_̵l̵e̵f̵t̵,̵N̵a̵t̵.̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲N̲a̲t̲.̲m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: ErdosStraus/PrimePositionJointPowerGaps.lean:520:0: 'ErdosStraus.PrimePositionJointPowerGaps.unequal_depths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionJointPowerGaps.lean:521:0: 'ErdosStraus.PrimePositionJointPowerGaps.joint_power_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionJointPowerGaps.lean:522:0: 'ErdosStraus.PrimePositionJointPowerGaps.single_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionJointPowerGaps.lean:523:0: 'ErdosStraus.PrimePositionJointPowerGaps.negative_association' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionJointPowerGaps.lean:524:0: 'ErdosStraus.PrimePositionJointPowerGaps.positive_association' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionJointPowerGaps.lean:525:0: 'ErdosStraus.PrimePositionJointPowerGaps.correlation_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionJointPowerGaps.lean:526:0: 'ErdosStraus.PrimePositionJointPowerGaps.association_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionJointPowerGaps.lean:527:0: 'ErdosStraus.PrimePositionJointPowerGaps.orbit_joint_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionJointPowerGaps.lean:528:0: 'ErdosStraus.PrimePositionJointPowerGaps.coprime_lag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionJointPowerGaps.lean:529:0: 'ErdosStraus.PrimePositionJointPowerGaps.power_lag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionJointPowerGaps.lean:530:0: 'ErdosStraus.PrimePositionJointPowerGaps.no_lag_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4091/4106] Replayed ErdosStraus.RowCurvature
+info: ErdosStraus/RowCurvature.lean:126:0: 'ErdosStraus.RowCurvature.product_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/RowCurvature.lean:127:0: 'ErdosStraus.RowCurvature.observed_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/RowCurvature.lean:128:0: 'ErdosStraus.RowCurvature.observed_near_flat_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/RowCurvature.lean:129:0: 'ErdosStraus.RowCurvature.gap_three_raw_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4092/4106] Replayed ErdosStraus.UpperRatioAtoms
+info: ErdosStraus/UpperRatioAtoms.lean:173:0: 'ErdosStraus.UpperRatioAtoms.single_factor_above_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/UpperRatioAtoms.lean:174:0: 'ErdosStraus.UpperRatioAtoms.factor_one_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/UpperRatioAtoms.lean:175:0: 'ErdosStraus.UpperRatioAtoms.exceptional_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/UpperRatioAtoms.lean:176:0: 'ErdosStraus.UpperRatioAtoms.two_active_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/UpperRatioAtoms.lean:177:0: 'ErdosStraus.UpperRatioAtoms.product_above_third_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/UpperRatioAtoms.lean:178:0: 'ErdosStraus.UpperRatioAtoms.normalized_observed_above_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4093/4106] Replayed ErdosStraus.Modules.InverseRows
+info: ErdosStraus/Modules/InverseRows.lean:35:0: 'ErdosStraus.PrimePositionLabelRecovery.equal_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/InverseRows.lean:36:0: 'ErdosStraus.PrimePositionLabelRecovery.reciprocal_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/InverseRows.lean:37:0: 'ErdosStraus.RowCurvature.readout_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/InverseRows.lean:38:0: 'ErdosStraus.RowCurvature.rowCurvature_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/InverseRows.lean:39:0: 'ErdosStraus.RowCurvature.readout_near_flat_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/InverseRows.lean:40:0: 'ErdosStraus.UpperRatioAtoms.factor_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/InverseRows.lean:41:0: 'ErdosStraus.UpperRatioAtoms.factor_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/InverseRows.lean:42:0: 'ErdosStraus.UpperRatioAtoms.factor_le_five_ninths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/InverseRows.lean:43:0: 'ErdosStraus.UpperRatioAtoms.factor_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/InverseRows.lean:44:0: 'ErdosStraus.UpperRatioAtoms.normalized_observed_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/InverseRows.lean:45:0: 'ErdosStraus.PrimePositionJointPowerGaps.no_lag_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4094/4106] Replayed ErdosStraus.PrimePositionFlatCells
+warning: ErdosStraus/PrimePositionFlatCells.lean:26:54: This simp argument is unused:
+  Nat.factorization_eq_zero_of_not_dvd (by decide : ¬7 ∣ 13)
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵o̵c̵a̵l̵S̵l̵o̵p̵e̵,̵f̵,̵s̵e̵v̵e̵n̵,̵t̵h̵i̵r̵t̵e̵e̵n̵,̵F̵i̵n̵s̵u̵p̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵,̵N̵a̵t̵.̵f̵a̵c̵t̵o̵r̵i̵z̵a̵t̵i̵o̵n̵_̵e̵q̵_̵z̵e̵r̵o̵_̵o̵f̵_̵n̵o̵t̵_̵d̵v̵d̵[̲l̲o̲c̲a̲l̲S̲l̲o̲p̲e̲,̲ ̲f̲,̲ ̲s̲e̲v̲e̲n̲,̲ ̲t̲h̲i̲r̲t̲e̲e̲n̲,̲ ̲F̲i̲n̲s̲u̲p̲p̲.̲a̲d̲d̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲N̲a̲t̲.̲f̲a̲c̲t̲o̲r̲i̲z̲a̲t̲i̲o̲n̲_̲e̲q̲_̲z̲e̲r̲o̲_̲o̲f̲_̲n̲o̲t̲_̲d̲v̲d̲ (by decide : ¬̵7̵∣̵1̵3̵)̵,̵N̵a̵t̵.̵f̵a̵c̵t̵o̵r̵i̵z̵a̵t̵i̵o̵n̵_̵e̵q̵_̵z̵e̵r̵o̵_̵o̵f̵_̵n̵o̵t̵_̵d̵v̵d̵ ̵(̵b̵y̵ ̵d̵e̵c̵i̵d̵e̵ ̵:̵ ̵¬̵1̵3̵∣̵7̵)̵]̵¬̲1̲3̲ ̲∣̲ ̲7̲)̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ErdosStraus/PrimePositionFlatCells.lean:27:24: This simp argument is unused:
+  Nat.factorization_eq_zero_of_not_dvd (by decide : ¬13 ∣ 7)
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵o̵c̵a̵l̵S̵l̵o̵p̵e̵,̵f̵,̵s̵e̵v̵e̵n̵,̵t̵h̵i̵r̵t̵e̵e̵n̵,̵F̵i̵n̵s̵u̵p̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵,̵N̵a̵t̵.̵f̵a̵c̵t̵o̵r̵i̵z̵a̵t̵i̵o̵n̵_̵e̵q̵_̵z̵e̵r̵o̵_̵o̵f̵_̵n̵o̵t̵_̵d̵v̵d̵[̲l̲o̲c̲a̲l̲S̲l̲o̲p̲e̲,̲ ̲f̲,̲ ̲s̲e̲v̲e̲n̲,̲ ̲t̲h̲i̲r̲t̲e̲e̲n̲,̲ ̲F̲i̲n̲s̲u̲p̲p̲.̲a̲d̲d̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲N̲a̲t̲.̲f̲a̲c̲t̲o̲r̲i̲z̲a̲t̲i̲o̲n̲_̲e̲q̲_̲z̲e̲r̲o̲_̲o̲f̲_̲n̲o̲t̲_̲d̲v̲d̲ (by decide : ¬̵7̵∣̵1̵3̵)̵,̵N̵a̵t̵.̵f̵a̵c̵t̵o̵r̵i̵z̵a̵t̵i̵o̵n̵_̵e̵q̵_̵z̵e̵r̵o̵_̵o̵f̵_̵n̵o̵t̵_̵d̵v̵d̵ ̵(̵b̵y̵ ̵d̵e̵c̵i̵d̵e̵ ̵:̵ ̵¬̵1̵3̵∣̵7̵)̵]̵¬̲7̲ ̲∣̲ ̲1̲3̲)̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ErdosStraus/PrimePositionFlatCells.lean:38:4: This simp argument is unused:
+  Nat.factorization_eq_zero_of_not_dvd (by decide : ¬7 ∣ 13)
+
+Hint: Omit it from the simp argument list.
+  simp [̵N̵a̵t̵.̵f̵a̵c̵t̵o̵r̵i̵z̵a̵t̵i̵o̵n̵_̵p̵o̵w̵,̵s̵e̵v̵e̵n̵,̵t̵h̵i̵r̵t̵e̵e̵n̵,̵F̵i̵n̵s̵u̵p̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵,̵[̲N̲a̲t̲.̲f̲a̲c̲t̲o̲r̲i̲z̲a̲t̲i̲o̲n̲_̲p̲o̲w̲,̲ ̲s̲e̲v̲e̲n̲,̲ ̲t̲h̲i̲r̲t̲e̲e̲n̲,̲ ̲F̲i̲n̲s̲u̲p̲p̲.̲a̲d̲d̲_̲a̲p̲p̲l̲y̲,̲
+      Nat.factorization_eq_zero_of_not_dvd (by decide : ¬̵7̵∣̵1̵3̵)̵,̵
+  ̵ ̵ ̵ ̵ ̵N̵a̵t̵.̵f̵a̵c̵t̵o̵r̵i̵z̵a̵t̵i̵o̵n̵_̵e̵q̵_̵z̵e̵r̵o̵_̵o̵f̵_̵n̵o̵t̵_̵d̵v̵d̵ ̵(̵b̵y̵ ̵d̵e̵c̵i̵d̵e̵ ̵:̵ ̵¬̵1̵3̵∣̵7̵)̵]̵¬̲1̲3̲ ̲∣̲ ̲7̲)̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ErdosStraus/PrimePositionFlatCells.lean:39:4: This simp argument is unused:
+  Nat.factorization_eq_zero_of_not_dvd (by decide : ¬13 ∣ 7)
+
+Hint: Omit it from the simp argument list.
+  simp [̵N̵a̵t̵.̵f̵a̵c̵t̵o̵r̵i̵z̵a̵t̵i̵o̵n̵_̵p̵o̵w̵,̵s̵e̵v̵e̵n̵,̵t̵h̵i̵r̵t̵e̵e̵n̵,̵F̵i̵n̵s̵u̵p̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵,̵[̲N̲a̲t̲.̲f̲a̲c̲t̲o̲r̲i̲z̲a̲t̲i̲o̲n̲_̲p̲o̲w̲,̲ ̲s̲e̲v̲e̲n̲,̲ ̲t̲h̲i̲r̲t̲e̲e̲n̲,̲ ̲F̲i̲n̲s̲u̲p̲p̲.̲a̲d̲d̲_̲a̲p̲p̲l̲y̲,̲
+      Nat.factorization_eq_zero_of_not_dvd (by decide : ¬̵7̵∣̵1̵3̵)̵,̵
+  ̵ ̵ ̵ ̵ ̵N̵a̵t̵.̵f̵a̵c̵t̵o̵r̵i̵z̵a̵t̵i̵o̵n̵_̵e̵q̵_̵z̵e̵r̵o̵_̵o̵f̵_̵n̵o̵t̵_̵d̵v̵d̵ ̵(̵b̵y̵ ̵d̵e̵c̵i̵d̵e̵ ̵:̵ ̵¬̵1̵3̵∣̵7̵)̵]̵¬̲7̲ ̲∣̲ ̲1̲3̲)̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ErdosStraus/PrimePositionFlatCells.lean:109:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ErdosStraus/PrimePositionFlatCells.lean:111:0: 'ErdosStraus.PrimePositionFlatCells.readout_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionFlatCells.lean:112:0: 'ErdosStraus.PrimePositionFlatCells.cell_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4095/4106] Replayed ErdosStraus.PrimePositionFlatTail
+info: ErdosStraus/PrimePositionFlatTail.lean:150:0: 'ErdosStraus.PrimePositionFlatTail.cutoff_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionFlatTail.lean:151:0: 'ErdosStraus.PrimePositionFlatTail.flat_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionFlatTail.lean:152:0: 'ErdosStraus.PrimePositionFlatTail.flat_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4096/4106] Replayed ErdosStraus.PrimePositionFlatRate
+warning: ErdosStraus/PrimePositionFlatRate.lean:56:13: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ErdosStraus/PrimePositionFlatRate.lean:62:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ErdosStraus/PrimePositionFlatRate.lean:152:0: 'ErdosStraus.PrimePositionFlatRate.finite_rate_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionFlatRate.lean:153:0: 'ErdosStraus.PrimePositionFlatRate.logarithmic_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4097/4106] Replayed ErdosStraus.PrimePositionFlatPrimeLimit
+info: ErdosStraus/PrimePositionFlatPrimeLimit.lean:46:0: 'ErdosStraus.PrimePositionFlatPrimeLimit.eligible_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionFlatPrimeLimit.lean:47:0: 'ErdosStraus.PrimePositionFlatPrimeLimit.eligibleMass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionFlatPrimeLimit.lean:48:0: 'ErdosStraus.PrimePositionFlatPrimeLimit.conditional_flat_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionFlatPrimeLimit.lean:49:0: 'ErdosStraus.PrimePositionFlatPrimeLimit.gap_three_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionFlatPrimeLimit.lean:50:0: 'ErdosStraus.PrimePositionFlatPrimeLimit.saddle_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4098/4106] Replayed ErdosStraus.PrimePositionSlowCounts
+info: ErdosStraus/PrimePositionSlowCounts.lean:76:0: 'ErdosStraus.PrimePositionSlowCounts.gap_three_slow_count_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionSlowCounts.lean:77:0: 'ErdosStraus.PrimePositionSlowCounts.slow_count_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionSlowCounts.lean:78:0: 'ErdosStraus.PrimePositionSlowCounts.conditional_slow_count_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4099/4106] Replayed ErdosStraus.PrimePositionFlatExcess
+info: ErdosStraus/PrimePositionFlatExcess.lean:190:0: 'ErdosStraus.PrimePositionFlatExcess.conditional_excess_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/PrimePositionFlatExcess.lean:191:0: 'ErdosStraus.PrimePositionFlatExcess.above_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionFlatExcess.lean:192:0: 'ErdosStraus.PrimePositionFlatExcess.conditional_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4100/4106] Replayed ErdosStraus.PrimePositionFlatWindow
+info: ErdosStraus/PrimePositionFlatWindow.lean:135:0: 'ErdosStraus.PrimePositionFlatWindow.sqrt_window_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4101/4106] Replayed ErdosStraus.PrimePositionFlatUpper
+info: ErdosStraus/PrimePositionFlatUpper.lean:174:0: 'ErdosStraus.PrimePositionFlatUpper.sqrt_window_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionFlatUpper.lean:175:0: 'ErdosStraus.PrimePositionFlatUpper.tailMass_isTheta' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4102/4106] Replayed ErdosStraus.PrimePositionFlatHeight
+info: ErdosStraus/PrimePositionFlatHeight.lean:76:0: 'ErdosStraus.PrimePositionFlatHeight.endpoint_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionFlatHeight.lean:77:0: 'ErdosStraus.PrimePositionFlatHeight.slow_prime_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/PrimePositionFlatHeight.lean:78:0: 'ErdosStraus.PrimePositionFlatHeight.slow_prime_rate_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4103/4106] Replayed ErdosStraus.Modules.NearEquality
+info: ErdosStraus/Modules/NearEquality.lean:29:0: 'ErdosStraus.PrimePositionSlowCounts.conditional_slow_count_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ErdosStraus/Modules/NearEquality.lean:30:0: 'ErdosStraus.PrimePositionFlatUpper.tailMass_isTheta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosStraus/Modules/NearEquality.lean:31:0: 'ErdosStraus.PrimePositionFlatHeight.slow_prime_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4104/4106] Built ErdosStraus.ProjectAudit (18s)
+✔ [4105/4106] Built ErdosStraus (22s)
+Build completed successfully (4106 jobs).

@@ -1,0 +1,4 @@
+Local rigidity: 28665 tests including 7822 successful residues.
+CRT check at q=375103, p=1109646949321: among s=[1, 5, 9, 13, 17] only s=9 works.
+Without the size bound: c=57, q=283, p=3069361, early i=354, d=3481.
+p=3361: first j=25, denominators=(84025, 850, 571370), next j=170.

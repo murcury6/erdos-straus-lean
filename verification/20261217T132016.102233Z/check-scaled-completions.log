@@ -1,0 +1,9 @@
+s= 1  largest only= 2  both= 1
+s= 2  largest only= 4  both= 1
+s= 3  largest only= 2  both= 1
+s= 6  largest only= 4  both= 1
+s=12  largest only= 4  both= 1
+s=30  largest only=10  both= 1
+s=60  largest only=12  both= 1
+4528 input and scale combinations passed.
+The exact-doubling criterion and divisor bounds passed for scales 1 through 4096.

@@ -1,0 +1,14 @@
+Finite enumeration: all 22040 primes 7 < p <= 250000; 44080 prescribed first denominators.
+Position 1 doubles | Position 2 doubles | observed count | observed share | theoretical limiting share
+               yes |                yes |           2540 |       0.115245 | 1/8
+               yes |                 no |           2930 |       0.132940 | 1/8
+                no |                yes |           6211 |       0.281806 | 1/4
+                no |                 no |          10359 |       0.470009 | 1/2
+Position 1: 5470 exact doublings, finite share 0.248185; limiting share 1/4.
+Position 2: 8751 exact doublings, finite share 0.397051; limiting share 3/8.
+Both positions double with a positive Type II count: 576.
+Finite disagreements with the residue-class predictor
+gap 1: 11045 inputs, 0 extra doublings, 0 missing doublings
+gap 3: 10995 inputs, 0 extra doublings, 0 missing doublings
+gap 5: 11045 inputs, 1174 extra doublings, 0 missing doublings
+gap 7: 10995 inputs, 578 extra doublings, 1246 missing doublings

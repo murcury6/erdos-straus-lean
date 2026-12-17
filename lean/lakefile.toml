@@ -1,0 +1,16 @@
+name = "erdos-straus"
+version = "0.1.0"
+defaultTargets = ["ErdosStraus"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.24.0"
+
+[[require]]
+name = "PrimeNumberTheoremAnd"
+git = "https://github.com/AlexKontorovich/PrimeNumberTheoremAnd"
+rev = "6a4a626388191511dc54a1ef7d9cef83493d6f87"
+
+[[lean_lib]]
+name = "ErdosStraus"

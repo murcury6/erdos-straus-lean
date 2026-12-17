@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the research project using the following information."
+title: "Isolated least multipliers in the Erdős–Straus equation"
+type: software
+authors:
+  - given-names: "Jordyn"
+    family-names: "Wood"
+repository-code: "https://github.com/murcury6/erdos-straus-lean"
+keywords:
+  - Egyptian fractions
+  - number theory
+  - Lean 4
+  - Erdős–Straus

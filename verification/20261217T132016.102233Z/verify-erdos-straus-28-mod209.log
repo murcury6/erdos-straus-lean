@@ -1,0 +1,6 @@
+p = 28 mod 209: every one of 288 reduced lifts has a proof.
+Nine classes mod 13, independent of 19: all 216 reduced lifts proved.
+p = 6 mod 11 and p != 1 mod 72: all 23 reduced lifts proved.
+Old residual 20521 mod 83160 gives 852121 mod 1580040.
+Old residual 68041 mod 83160 gives 400681 mod 1580040.
+Composite shift 143 succeeds at 26631721 after both tests at 11 fail.

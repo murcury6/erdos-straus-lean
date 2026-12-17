@@ -1,0 +1,15 @@
+rate=8.979040785963; leading constant=0.429024719700
+n=1        log10(F)=-3.9020041  actual/asymptotic=2.31772259  truncation<=3.16e-45
+n=2        log10(F)=-7.7288194  actual/asymptotic=1.93766642  truncation<=1.42e-48
+n=5        log10(F)=-19.4603017  actual/asymptotic=1.13624071  truncation<=1.96e-53
+n=20       log10(F)=-77.6858122  actual/asymptotic=1.05231993  truncation<=1.71e-64
+n=100      log10(F)=-389.3129633  actual/asymptotic=1.02174139  truncation<=7.13e-78
+n=1000     log10(F)=-3898.4429434  actual/asymptotic=0.93851335  truncation<=3.2e-91
+n=10000    log10(F)=-38993.8695685  actual/asymptotic=0.94756813  truncation<=6.24e-97
+n=100000   log10(F)=-389952.6526736  actual/asymptotic=1.00336019  truncation<=7.83e-99
+n=1000000  log10(F)=-3899545.2330420  actual/asymptotic=1.00139040  truncation<=1.96e-99
+least prime at n=1: p=60285677, Type II counts 100 and 196, ratio=49/25
+least prime at n=2: p=274574143841, Type II counts 81 and 121, ratio=121/81
+p=60285677, top x=165620, exponents (2, 2), counts=[(175, 100), (343, 196)], jump=49/25
+p=861221, top x=2366, exponents (1, 2), counts=[(15, 15), (35, 35)], jump=7/3
+p=71415341, top x=196196, exponents (3, 1), counts=[(147, 84), (315, 180)], jump=15/7

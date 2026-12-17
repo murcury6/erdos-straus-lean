@@ -1,0 +1,5 @@
+C_plus: [0.76931127663, 0.76931204595]
+C_minus: [0.79106463523, 0.79106542630]
+C: [0.96348966392, 0.96349062742]
+K: [0.92773147329, 0.92773332876]
+Verified both conditional frequencies, the variance bound and negative correlation.

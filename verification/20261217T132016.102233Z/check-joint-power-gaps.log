@@ -1,0 +1,11 @@
+lag    1   283/455   finite interval [468703/753571, 468705/753571]
+lag    5   283/455   finite interval [468703/753571, 468705/753571]
+lag    7   66/91   finite interval [66/91, 546548/753571]
+lag   13   60/91   finite interval [60/91, 496862/753571]
+lag   49   66/91   finite interval [66/91, 546548/753571]
+lag  169   60/91   finite interval [60/91, 496862/753571]
+lag   91   33043/41405   finite interval [601381/753571, 601383/753571]
+lag  637   6618/8281   finite interval [6618/8281, 602240/753571]
+lag 1183   6612/8281   finite interval [6612/8281, 601694/753571]
+lag 8281   3014203/3767855   finite interval [602839/753571, 602841/753571]
+Checked all 753,571 endpoint residues for each of ten lags.

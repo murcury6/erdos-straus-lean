@@ -1,0 +1,359 @@
+THE LEAST MULTIPLIER OF A PRIME IN AN ERDOS-STRAUS DECOMPOSITION
+21 November 2026
+
+Let p be an odd prime. Among all positive integer decompositions of
+4/p into three unit fractions, let mu(p) be the least j such that pj
+is one of their denominators. Put mu(p)=infinity if no decomposition
+exists. At least one denominator of every decomposition is divisible
+by p, by clearing the equation and reducing modulo p.
+
+We construct primes p = 1 mod 840 with prescribed finite mu(p).
+For every h for which 4h-1 is a prime greater than 7, infinitely many
+such p have mu(p)=h. There are also explicitly realized composite
+moduli 4h-1. Among prime multipliers t, the condition that 4t-1 be
+a prime greater than 7 characterizes exactly which t occur as mu(p)
+for p = 1 mod 840. The universal existence problem remains open.
+
+Sections 7 and 8 link the minimum to the two fixed denominators from
+the paired-shift argument. Section 8 prescribes arithmetic progressions
+in each of the six difficult classes on which every prime has both a
+Type I and a Type II solution sharing a denominator.
+
+1. A fixed multiple of p
+
+Fix j>=1 and put k=4j-1. All divisors in this note are positive.
+Suppose p does not divide k. A decomposition containing pj exists if
+and only if
+
+    p = -u/v (mod k) for some u|j and v|j.                   (1)
+
+A quotient modulo k uses the inverse of its denominator, which exists
+because gcd(j,k)=1. To prove this, the remaining denominators y,z
+must solve k/(pj)=1/y+1/z, or
+
+    (ky-pj)(kz-pj)=(pj)^2.
+
+Both factors are positive. Some divisor F of (pj)^2 must therefore be
+-pj modulo k. Its complementary divisor automatically has the same
+residue, since pj is a unit modulo k. This condition is also sufficient.
+The residues F/(pj) form the set of ratios of two divisors of pj, as
+is seen by comparing prime exponents. This set is the product of
+{1,p,1/p} and the ratios of two divisors of j. The description works
+even if p divides j, since exponent intervals add. The latter ratio set
+misses -1: for u,v divisors of j, 0<u+v<=2j<k. It is closed under
+inversion. Hence the product contains -1 exactly under (1).
+
+If (1) holds, d=ju/v is a divisor of j^2. The three denominators
+
+    pj,   y=(pj+d)/k,   z=(pj+(pj)^2/d)/k                  (2)
+
+are integers, since pj+d=j(p+u/v) vanishes modulo k and the
+complementary divisor gives z. Formula (2) gives two denominators
+divisible by p when p>j. More directly, a solution whose only
+p-divisible denominator is pj would force p|k, by reducing
+k yz = pj(y+z) modulo p. Thus the Type II test already controls
+both types at j when p>4j.
+
+2. Forcing the first successful multiplier
+
+Given h>=1, let q=4h-1 and M=lcm(840, 4j-1 for 1<=j<h).
+Among primes p>4h with p=1 mod M, one can realize mu(p)=h if and
+only if there are u,v dividing h for which
+
+    gcd(q,M) divides u+v.                                   (3)
+
+In the affirmative case, infinitely many such primes exist. Indeed,
+for j<h, p=1 mod 4j-1, and (1) would require 4j-1 to divide u'+v'
+for some divisors u',v' of j. The preceding strict inequality rules
+this out. At h, (1) asks for p=-u/v mod q. The Chinese remainder
+theorem makes this compatible with p=1 mod M exactly under (3).
+The resulting class is a unit modulo lcm(M,q), so it contains
+infinitely many primes by Dirichlet's theorem. Formula (2) gives a
+decomposition for each prime in the class exceeding 4h. Conversely
+any such prime with mu(p)=h supplies a pair u,v in (1), hence (3).
+Criterion (3) addresses the specified class p=1 mod M.
+
+When q is prime and q>7, gcd(q,M)=1. Choose u=1 and v=h, so d=1.
+Here p=-4 mod q, y=(ph+1)/q, and the denominators are ph,y,phy.
+This identity is classical. The previous paragraph proves its first
+multiplier is exactly h along the chosen progression. There are
+infinitely many such h since the primes q=3 mod 4 are unbounded.
+
+Composite example in infinite families. Take q=3r, where r>7 is
+prime and r=1 mod 4. The first positive multiple of r that is 3 mod 4
+is 3r. Thus r does not divide M and gcd(q,M)=3. Here h=(3r+1)/4
+is 1 mod 3. Condition (3) holds exactly when some prime divisor of h
+is 2 mod 3: such a divisor can pair with 1, and in its absence every
+divisor is 1 mod 3. In particular, all primes r=5 mod 8, r>7, work,
+as h is even. Use (u,v)=(2,1), giving p=-2 mod q, y=h(p+2)/q and
+the three denominators ph,y,py/2. The quotient y is even, since q
+is odd and h is even.
+
+3. A descent that classifies prime multipliers
+
+Suppose t is prime and q=4t-1. Whenever p is prime and p does not
+divide q, (1) at t allows exactly the set of residues
+{-1,-4,-1/4} modulo q, with possible coincidences. For any k=4j-1,
+the divisors 1,j of j always supply all three of these residues
+modulo k, since j=1/4 mod k.
+
+If q is composite, some prime divisor k of q is 3 mod 4, by the
+factorization of q modulo 4. This divisor is proper. Every successful
+class at t therefore reduces to a successful class at j=(k+1)/4<t.
+So for p not dividing q, t cannot be mu(p).
+
+For completeness, suppose p=1 mod 4 and p divides q. Set K=q/p.
+Then K=3 mod 4, K>=3 and gcd(K,t)=1. The two remaining unit fractions
+would sum to K/t. Their factorization condition requires K|t+e for
+some e in {1,t,t^2}, the full set of divisors of t^2. For e=t this
+would imply K|2. For e=1 or t^2 it implies K|t+1, hence K|5 because
+4t=1 mod K. Neither possibility is consistent with K=3 mod 4. This
+settles the exceptional case.
+
+Thus for primes p=1 mod 840 and prime t, a composite 4t-1 excludes t
+as a least multiplier for every p. If t=2 then q=7 and p=1 mod 7
+also excludes t. Every remaining t with 4t-1 prime is realized by
+Section 2, in infinitely many primes p. The infinitude of prime pairs
+t,4t-1 is not needed. As a test at an individual p, any prime least
+multiplier t must have q=4t-1 a prime divisor of
+(p+1)(p+4)(4p+1), by the three possible residue classes above.
+
+4. A quantitative worst-case lower bound among solved primes
+
+Take q=4h-1 prime, q>7, and use the progression in Section 2 with
+p=-4 mod q. Its modulus is N=lcm(840,3,7,...,q). Let p be the least
+prime in this class. Since p=1 mod M, p>=M+1, and M is a multiple
+of 8(q-4) (q-4 is odd), p>4h. Thus mu(p)=h. Linnik's theorem with
+an admissible exponent L gives p<=C N^L.
+
+The size of this particular modulus has an elementary description.
+For an odd prime s=3 mod 4, its first occurrence in 3,7,...,q is at
+s. For an odd prime s=1 mod 4 it is at 3s. The contribution to log N
+from higher powers and the fixed factor 840 is O(sqrt(q) log^2 q):
+for each exponent at least two there are at most sqrt(q) possible
+bases, each contributing at most log q, with O(log q) exponents.
+Writing theta(x;4,a) for the sum of log s over primes s<=x in the
+indicated class gives
+
+    log N = theta(q;4,3) + theta(q/3;4,1) + O(sqrt(q) log^2 q)
+          = (2/3+o(1))q = (8/3+o(1))h.
+
+The second equality uses the prime number theorem in the two fixed
+progressions. Since q grows along primes 3 mod 4, the resulting p
+are distinct (their values of mu differ) and tend to infinity. With
+natural logarithms this yields
+
+    limsup mu(p)/log p >= 3/(8L).
+
+The limsup is over primes p=1 mod 840 having a decomposition.
+Taking L=5.2, an exponent proved by Xylouris, gives 15/208.
+This lower bound concerns small p-divisible denominators on inputs
+with an explicit decomposition.
+
+5. Exact checks
+
+In the following triples the first entry is ph. Direct multiplication
+gives 4xyz=p(xy+xz+yz) in each case.
+
+    h    q    p               x, y, z
+    3   11    5881            17643, 1604, 28299372
+    5   19    314161          1570805, 82674, 129864732570
+    6   23    7197961         43187766, 1877729, 81094920663414
+   10   39    120542831641    1205428316410, 30908418370,
+                               1862894135932250822585
+
+Primality was checked by integer trial division through the square
+root of each p. Minimality was independently checked using the
+original two-unit-fraction factorization. For each j=1,...,h,
+enumerate D=p^i b for i=0,1,2 and every b|j^2, and test whether
+4j-1 divides pj+D. This enumerates every divisor of (pj)^2 here
+since p>j. In each row the count was zero for every j<h and two
+at j=h (the two complementary factors).
+
+A second check used every prime p=1 mod 4 up to 197 and every j
+from 1 to 50. For B=pj and k=4j-1, it enumerated y from
+floor(B/k)+1 to floor(2B/k), then tested if B*y/(k*y-B) was integral.
+This direct search permits y<=z and covers all solutions with pj.
+It agreed with (1) in all 1,028 cases with p not dividing k.
+Among the 22 remaining cases, all six with j prime gave no solution,
+as predicted in Section 3. In the seven instances in which a prime j
+with composite k succeeded, an earlier multiplier succeeded as well.
+
+6. Relation to earlier work
+
+The project notes wide-research-2026-10-15.txt and
+sums-and-descent-2026-10-15.txt establish the Type II divisor
+criterion, its divisor-ratio version, and the obstruction to any
+fixed cutoff obtained by setting p=1 in the relevant progressions.
+The global-density-and-transport-barrier-2026-10-16.txt note uses
+Linnik's theorem for a different statistic involving shifted factors.
+The present results combine these tools to attain exact least
+multipliers, classify prime minima and bound worst-case growth of mu.
+
+M. Chamberland, The Erdos-Straus Conjecture and the Structure of
+Primes, Integers 26 (2026), A42, Theorem 1, gives the Type II criterion
+p=qr-4s1s2 with s1,s2|(q+1)/4. Its Section 3 includes the special
+congruence families used here and discusses numerical examples with
+restrictions on q. https://math.colgate.edu/~integers/aa42/aa42.pdf
+
+R. Marangoni, The Erdos-Straus equation with a fixed denominator,
+author's preprint v0.3 (27 September 2026), Theorem 5 and Proposition 6,
+gives the fixed-multiplier Type II formula and the p=1 obstruction
+for finite catalogues. Its minimal-k computation in Section 8 uses a
+different parameter k=uv/x for denominators x,pu,pv.
+https://www.academia.edu/176400926/The_Erd%C5%91s_Straus_equation_with_a_fixed_denominator_Divisor_criteria_and_quadratic_obstructions_with_reproducible_finite_searches
+
+T. Xylouris, On Linnik's constant, gives the admissible exponent 5.2
+used in Section 4. https://arxiv.org/abs/0906.2749
+For the fixed-modulus prime number theorem, see the explicit bounds
+of Bennett, Martin, O'Bryant and Rechnitzer for theta(x;q,a).
+https://arxiv.org/abs/1802.00085
+
+The cited ES results establish the underlying identities. This note
+makes no claim of publication priority for the minimum-value results.
+Universal coverage would still require a witness at some multiplier
+for each unresolved prime, or another proof that each has a solution.
+
+7. Prescribed least multiplier together with failure at a fixed denominator
+
+Fix d>0, d=3 mod 4, and any one of the six unit square classes
+a=1,121,169,289,361,529 modulo 840. Fix h for which q=4h-1 is prime
+and q>max(7,4d). Write A=(p+d)/4 and B=(dp+1)/4. There is a single
+reduced arithmetic progression of primes p=a mod 840 with all of the
+following properties for sufficiently large p and X.
+
+  (i)  Every p>4h in the progression satisfies mu(p)=h. An explicit
+       Type II solution uses ph, y=(ph+1)/q, and phy.
+
+  (ii) Within the progression, the count of primes p<=X admitting
+       no representation containing A as a denominator has order
+       X/(log X)^(3/2). The count admitting no representation with
+       denominator pB separately has that same order.
+
+  (iii) Among the failures at A, all but O(X/(log X)^2) have a Type I
+        solution containing pB. Among the failures at pB, all but
+        O(X/(log X)^2) have an ordinary Type II solution containing A.
+        Constants may depend on a,d,h.
+
+In particular there are infinitely many primes having the prescribed
+least multiplier h and an explicit Type II solution, no decomposition
+at all containing A, and a Type I solution containing pB.
+
+Construction. Let L_0=lcm(840,d,4j-1 for 1<=j<h). Choose an integer t
+whose square is a modulo 840 and which is a unit modulo L_0. One can
+use a unit root of a mod 840 and require t=1 modulo each prime of L_0
+outside 840. The Chinese remainder theorem gives a single reduced
+progression modulo L=L_0 q by imposing
+
+    p=t^2 mod L_0,     p=-4 mod q.
+
+Here q does not divide L_0 because it is greater than 7, d and all the
+earlier moduli. At h the choice of the divisor 1 of h^2 in formula (2)
+yields the displayed solution.
+
+For j<h put k=4j-1. Every prime ell dividing j has Jacobi symbol
+(ell/k)=+1. For odd ell, reciprocity and k=3 mod 4 give
+(ell/k)=(-k/ell)=(1/ell)=1. For ell=2, even j implies k=7 mod 8
+and (2/k)=1 by the supplementary law. Consequently every ratio of
+two divisors of j has Jacobi symbol +1 modulo k. Since p is a unit
+square modulo k and (-1/k)=-1, no such ratio equals -p. This excludes
+every j<h by (1), including both kinds of decomposition. It proves (i).
+
+For (ii) we apply the one-form argument of Section 5 of
+erdos-straus-shift-bridge-2026-11-21.txt with this enlarged fixed L.
+Here are the local hypotheses in that argument. Let chi=(./d).
+Since p=t^2 mod d, chi(p)=1, and both A and B are units of character
++1 modulo d. For every odd prime ell|L_0 outside d, p is a unit square
+modulo ell. If ell|A then -d=p mod ell, and if ell|B then
+-d=p^(-1) mod ell. Either gives chi(ell)=(-d/ell)=+1 by reciprocity.
+Primes dividing d divide neither A nor B. The progression gives p=1
+mod 8, so for 2 to divide A or B we must have d=7 mod 8, in which
+case chi(2)=1. At the extra prime q, neither A nor B is divisible
+by q: their numerators are d-4 and 1-4d modulo q, both nonzero by
+the assumptions on d and q.
+
+Thus every negative-character prime dividing L is already absent
+from both cofactors. Every other negative-character prime is coprime
+to L, so its single excluded root for either form combines with the
+fixed progression by the Chinese remainder theorem. The same
+Bombieri--Vinogradov bound applies to moduli Le with this fixed L,
+and the upper bound for the two surviving negative factors in
+Section 5 continues to apply after dropping the progression in that
+upper bound. Its lower sieve therefore supplies, separately for A
+and B, at least c_{a,d,h} X/(log X)^(3/2) primes with only
+positive-character prime divisors in the indicated cofactor. This
+rules out -1 and -p in the divisor ratios at A, and -1 at B. The
+matching upper bound is inherited from the unrestricted one-form
+bound of Section 3 of the same note.
+
+Finally the two-form upper bound in that Section 3 gives
+O_d(X/(log X)^2) primes failing both ordinary tests, hence at most
+this many in our progression. Failure of every representation at A
+implies ordinary failure there; failure at pB is exactly ordinary
+failure of the B test. The ordinary successes at A and B construct
+the Type II and Type I representations, respectively, giving (iii).
+
+For an exact example outside the class 1 modulo 840, take d=3, h=6,
+q=23, a=169 and t=13. The progression is p=1931329 mod 4037880.
+For p=14044969 in it, A=3511243 is a prime equal to 1 mod 3, while
+B=10533727=17*601*1031. Thus A fails both targets and 17= -1 mod 3
+certifies the split at B. Two triples of denominators are
+
+    (84269814, 3663905, 308756592863670)    with least multiplier 6,
+    (147945869169463, 3717786, 63202362)   with first entry pB.
+
+Integer trial division verifies the primalities and factorization;
+both triples satisfy 4xyz=p(xy+xz+yz) by direct multiplication.
+
+8. Two explicit decompositions with a common denominator
+
+Fix any positive shift d=3 mod 4 and one of the six classes a above.
+Let q>7 be a prime congruent to -1 modulo 4d, and put
+
+    t=(q+1)/(4d),     h=dt,     q=4h-1.
+
+There are infinitely many such q by Dirichlet's theorem. For each q
+there is a reduced progression inside p=a mod 840 in which every
+prime p>4h has mu(p)=h and admits the following two representations.
+Put y=t(dp+1)/q and B=(dp+1)/4. Their denominators are
+
+    Type II     (ph, y, p d y),
+    Type I      (y, q y, pB).
+
+Thus both include y, and the second contains the complementary
+denominator pB for every prime in this progression.
+
+Proof. Take L_0 and a unit whose square is a mod 840 as in Section 7,
+and fix p to that square mod L_0. At the fresh prime q impose
+dp=-1 mod q; this is compatible since gcd(q,d L_0)=1. It follows
+that y is a positive integer. Since t<=h and q=4h-1<p, both t and
+q are units modulo p. Reducing qy=t(dp+1) modulo p gives p not
+dividing y. The two unit-fraction splittings are
+
+    1/y + 1/(p d y) = (dp+1)/(p d y) = q/(ph),
+    1/y + 1/(q y)   = (q+1)/(q y)    = d/B.
+
+Adding 1/(ph) and 1/(pB), respectively, proves the claims and gives
+the stated types. All smaller multipliers fail by the square-class
+argument of Section 7. The two formulas are instances of the standard
+divisor constructions: at multiplier h use (u,v)=(1,d) in (1);
+at cofactor B use its divisor q, which is -1 mod d. The conclusion
+combines them at their common denominator and controls the first
+possible multiplier.
+
+For every such q with q not dividing d^2-1 (in particular q>d^2+1),
+the count of p<=X in this progression admitting no representation
+with A=(p+d)/4 as denominator has order X/(log X)^(3/2). Indeed
+q|A would give d^2=1 mod q since dp=-1 mod q. At every other fixed
+prime the same local checks as in Section 7 hold. The additive-form
+lower sieve and upper bound in the paired-shift note therefore apply
+unchanged. All of these failures at A have the displayed Type I
+solution containing pB and the Type II solution with minimum ph.
+
+For d=h=3, q=11 and p=5881, we have A=1471 prime and A=1 mod 3,
+B=4411=11*401, and y=1604. Since p=1 mod 3, the divisor ratios of A
+miss both required targets. The two triples are
+
+    (17643, 1604, 28299372),     (1604, 17644, 25941091).
+
+Here the absence of multipliers 1 and 2 was also checked in Section 5.

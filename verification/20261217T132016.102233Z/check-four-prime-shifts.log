@@ -1,0 +1,20 @@
+Checked p = 1 (mod 24), p <= 250000, p > shift.
+32459 fixed-shift prime inputs; 84454 unordered strict completions; direct divisor and channel sets agree exactly.
+Failures by number of certificates
+shift    zero   one  multiple
+    3       0  1348         0
+    7       0   700         0
+   11     161   792         0
+   15       0   739         0
+   19     761   980         0
+   27     510  1338         0
+   35     575  1004         0
+   39     297   815         0
+   51     388  1353       503
+   55     601  1016         0
+   63     657   695         0
+   75     481  1350       583
+Failure with no quadratic certificate: shift=11, p=193, T=51, factorization={3: 1, 17: 1}
+shift 51, both certificates (3, 51): p=457, p mod 840=457, T=127, factorization={127: 1}
+shift 51, p=1 mod 840, unique conductor 3: p=2521, T=643, factorization={643: 1}
+shift 51, p=1 mod 840, unique conductor 51: p=7561, T=1903, factorization={11: 1, 173: 1}

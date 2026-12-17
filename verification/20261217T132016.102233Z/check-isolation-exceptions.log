@@ -1,0 +1,7 @@
+p=65881, q=139, j=35, i=174, branch=u, defect=4
+p=1495321, q=467, j=117, i=1518, branch=Cv, defect=4
+p=178609, q=83, j=21, i=104, branch=u, defect=4
+p=2756569, q=683, j=171, i=2220, branch=u, defect=12
+p=4477729, q=683, j=171, i=2220, branch=Cv, defect=4
+p=257366209, q=24107, j=6027, i=174776, branch=Cv, defect=4
+Swept 27137 parameter tuples. Counts by passing divisor: {'rigid': 3889, 'size-bound-unavailable-u': 92, 'u': 12, 'Cv': 17, 'size-bound-unavailable-Cv': 5}

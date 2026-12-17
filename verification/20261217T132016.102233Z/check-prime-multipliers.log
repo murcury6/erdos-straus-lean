@@ -1,0 +1,6 @@
+16380 divisor tests agree with direct searches, including 339 gaps divisible by p.
+p=66529, k=4, first multiplier=10, denominators=(665290, 17060, 226996948)
+p=66529, k=5, first multiplier=8, denominators=(532232, 13647, 7263370104)
+p=2521, first multiplier=12, denominators=(30252, 644, 1217643)
+p=3361, first multiplier=25, denominators=(84025, 850, 571370)
+p=76441, first multiplier=36, denominators=(2751876, 19244, 3309818859)

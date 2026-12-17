@@ -1,0 +1,11 @@
+9/n, 1 <= n <= 100000: 23685 exceptions (A=8814, 3A=3082, B1=5954, B2=5835), 76315 represented, zero disagreements.
+C6: 3 inverse classes, 6 unordered profiles at length 2, 10 at length 3.
+  target (3,): 1 extremal misses, uniform generator directions [(1,)], 0 misses at length 3; largest aperiodic miss length 2 (1 profiles).
+C10: 5 inverse classes, 70 unordered profiles at length 4, 126 at length 5.
+  target (5,): 2 extremal misses, uniform generator directions [(1,), (3,)], 0 misses at length 5; largest aperiodic miss length 4 (2 profiles).
+C18: 9 inverse classes, 12870 unordered profiles at length 8, 24310 at length 9.
+  target (9,): 3 extremal misses, uniform generator directions [(1,), (5,), (7,)], 0 misses at length 9; largest aperiodic miss length 8 (3 profiles).
+C2 x C4: 5 inverse classes, 35 unordered profiles at length 3, 70 at length 4.
+  target (0, 2): 0 extremal misses, uniform generator directions [], 0 misses at length 4; largest aperiodic miss length 2 (1 profiles).
+  target (1, 0): 0 extremal misses, uniform generator directions [], 0 misses at length 4; largest aperiodic miss length 1 (2 profiles).
+  target (1, 2): 0 extremal misses, uniform generator directions [], 0 misses at length 4; largest aperiodic miss length 1 (2 profiles).

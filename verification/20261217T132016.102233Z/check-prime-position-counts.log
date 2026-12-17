@@ -1,0 +1,3 @@
+1904 numerator/prime/position comparisons passed.
+Finite total-count comparison for 7 < p <= 250000: {'first wins': 14748, 'tie': 886, 'second wins': 6406}
+Both exact quadratic-coset formulas agreed at 6256 eligible primes.
